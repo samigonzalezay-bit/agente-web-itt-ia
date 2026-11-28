@@ -14,7 +14,8 @@ CHUNK_OVERLAP = 150
 K = 4
 EMBEDDING_MODEL = 'sentence-transformers/paraphrase-multilingual-mpnet-base-v2'
 # Se puede fijar una carpeta descargada para ejecutar totalmente sin Internet.
-EMBEDDING_PATH = os.getenv('ITT_EMBEDDINGS_PATH', EMBEDDING_MODEL)
+_LOCAL_EMBEDDINGS = ROOT / '.models/paraphrase-multilingual-mpnet-base-v2'
+EMBEDDING_PATH = os.getenv('ITT_EMBEDDINGS_PATH', str(_LOCAL_EMBEDDINGS) if (_LOCAL_EMBEDDINGS / '.ready').exists() else EMBEDDING_MODEL)
 OFFLINE = os.getenv('ITT_OFFLINE', '0') == '1'
 URLS = list(dict.fromkeys(r['url'] for r in json.loads((DATA_DIR / 'fuentes.json').read_text(encoding='utf-8')) if r.get('status') == 200 and r.get('tipo') != 'pdf'))
 REFUSAL = 'No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.'

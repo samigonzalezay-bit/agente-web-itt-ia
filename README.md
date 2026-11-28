@@ -11,6 +11,7 @@ Agente web local del Instituto Tecnológico de Tepic (TecNM), con LangChain, RAG
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe scripts/descargar_embeddings.py
 # En LM Studio: cargar google/gemma-4-e4b e iniciar servidor en puerto 1234.
 Invoke-RestMethod http://localhost:1234/v1/models
 $env:ITT_OFFLINE="1"
@@ -26,7 +27,7 @@ Si LM Studio muestra otro identificador, consultar `/models` y definir `$env:LM_
 
 1. Descargar previamente los pesos de LM Studio y preparar el índice con `python rag_engine.py`.
 2. Los respaldos oficiales están en `data/`, con URL, fecha UTC y huella en `fuentes.json`.
-3. Definir `ITT_OFFLINE=1` para omitir la carga web. El caché de Hugging Face debe conservarse, o `ITT_EMBEDDINGS_PATH` debe apuntar a una carpeta local del modelo.
+3. Definir `ITT_OFFLINE=1` para omitir la carga web. Si se ejecutó `scripts/descargar_embeddings.py`, se detecta automáticamente `.models/paraphrase-multilingual-mpnet-base-v2`; se valida el SHA-256 LFS de sus pesos y se registra la revisión en `embeddings_manifest.json`. Alternativamente conservar el caché de Hugging Face o definir `ITT_EMBEDDINGS_PATH` con una carpeta local del modelo.
 4. Chroma se persiste en `.chroma/`; no se publica en Git. El cargador local evita depender de las páginas, **no garantiza disponibilidad de pesos ni del LLM**.
 
 ## Arquitectura
@@ -37,6 +38,8 @@ Si LM Studio muestra otro identificador, consultar `/models` y definir `$env:LM_
 - `rag_engine.py`: WebBaseLoader + respaldos, RecursiveCharacterTextSplitter (1000/150), embeddings `sentence-transformers/paraphrase-multilingual-mpnet-base-v2`, Chroma persistente y ChatOpenAI a `http://localhost:1234/v1`, temperatura 0, k=4.
 - `scripts/recopilar_fuentes.py`, `scripts/completar_documentos.py` y `scripts/ampliar_cobertura.py`: capturas verificadas, extracción PDF, retículas y procedimientos SGC 2026. Ejecutar los tres en ese orden para actualizar; después reconstruir índice. HTTP 200 no demuestra vigencia administrativa.
 - `scripts/generar_entregables.py`: diagramas, PDF y PPTX reproducibles.
+- `scripts/validacion_local.py` y `scripts/validar_entregables.py`: pruebas de arranque, contrato de interfaz, paginación, índice, huellas y tiempos de presentación.
+- `scripts/exportar_entrega.py`: ZIP del código sin pesos ni entorno y huellas de los archivos finales.
 - `tests/stress_test.py`: 14 consultas institucionales + 3 ajenas al dominio.
 - `tests/test_unit.py`: pruebas de política, respaldos y fallos de conexión.
 

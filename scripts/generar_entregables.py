@@ -70,6 +70,7 @@ def diagrams():
 
 
 def report(results, sources):
+    has_inference = any(r['estado'] == 'EJECUTADA_LLM' for r in results['casos'])
     output = OUT / 'Reporte_Proyecto_Final_IA_ITT.pdf'
     cv = canvas.Canvas(str(output), pagesize=(595.28, 841.89))
     cv.setTitle('Agente Web de Asistencia Institucional para el ITT')
@@ -79,6 +80,17 @@ def report(results, sources):
     heading = ParagraphStyle('head', parent=body, fontSize=14, leading=19, textColor=colors.HexColor(NAVY), spaceAfter=12)
     pages = []
     def p(text, style=body):
+        if has_inference:
+            replacements = {
+                'A la fecha de elaboración, el servidor de LM Studio no estuvo disponible: las respuestas comparativas institucionales quedan explícitamente pendientes.': 'La suite actual contiene inferencias reales; requieren revisión factual humana antes de concluir exactitud.',
+                'El servidor no respondió durante la preparación.': 'El diagnóstico de servidor se documenta en la sección de resultados.',
+                'No existe evidencia generativa institucional mientras el servidor no esté disponible.': 'Las inferencias institucionales ejecutadas se conservan en resultados_pruebas.md.',
+                'la inferencia institucional permanece condicionada a LM Studio.': 'las respuestas reales requieren revisión factual del equipo.',
+                'no hubo inferencias generativas disponibles.': 'faltan métricas de revisión factual de las inferencias.',
+                'Encender LM Studio, correr suite y revisar manualmente las 14 respuestas institucionales.': 'Revisar manualmente las respuestas institucionales y completar casos pendientes o con error.',
+            }
+            for old,new in replacements.items():
+                text = text.replace(old,new)
         return Paragraph(text, style)
     def table(rows, widths=None):
         t = Table([[p(escape(str(x)), small) for x in row] for row in rows], colWidths=widths or [115, 376])
@@ -173,6 +185,7 @@ def report(results, sources):
         'Instituto Tecnológico de Tepic. (s. f.). <i>Información para estudiantes, egresados y personal</i>. Tecnológico Nacional de México. https://tepic.tecnm.mx/estudiantes ; https://tepic.tecnm.mx/egresados ; https://tepic.tecnm.mx/personal',
         'Instituto Tecnológico de Tepic. (2026). <i>Convocatoria de reinscripción agosto–diciembre 2026 y calendario escolar</i>. https://tepic.tecnm.mx/aviso/2026/325 ; https://tepic.tecnm.mx/aviso/2026/327',
         'Instituto Tecnológico de Tepic. (s. f.). <i>Vinculación, bolsa de trabajo y documentos normativos</i>. https://tepic.tecnm.mx/vinculacion ; https://tepic.tecnm.mx/vinculacion/bolsaTrabajo ; https://tepic.tecnm.mx/personal/docsNormativos',
+        'Instituto Tecnológico de Tepic. (2026). <i>Proceso de vinculación: Sistema de Gestión de la Calidad</i>. https://tepic.tecnm.mx/tecnologico/sgc/VI',
         'Tecnológico Nacional de México. (2016). <i>Manual de lineamientos académico-administrativos</i>. https://st03.tepic.tecnm.mx/TPC/normativos/2016/Manual-de-Lineamientos-TecNM.pdf',
         'Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W., Rocktäschel, T., Riedel, S., &amp; Kiela, D. (2020). <i>Retrieval-augmented generation for knowledge-intensive NLP tasks</i>. arXiv. https://arxiv.org/abs/2005.11401',
         'LangChain. (s. f.). <i>LangChain documentation</i>. https://docs.langchain.com/',
@@ -237,6 +250,9 @@ def presentation(results, sources):
     # Distribución exacta: 25 minutos de contenido + 5 de demostración.
     slides = [(t,b,m + (0.5 if i in [5,6,9,13] else 0),n,img)
               for i,(t,b,m,n,img) in enumerate(slides,1)]
+    if any(c['estado'] == 'EJECUTADA_LLM' for c in results['casos']):
+        slides = [(t,[b.replace('LM Studio: pendiente de habilitar','Revisión factual pendiente').replace('Inferencia pendiente de validación','Respuestas por evaluar') for b in bullets],m,n,img)
+                  for t,bullets,m,n,img in slides]
     assert sum(x[2] for x in slides) == 30
     for index, (title, bullets, minutes, notes, image) in enumerate(slides,1):
         slide = prs.slides.add_slide(prs.slide_layouts[6])

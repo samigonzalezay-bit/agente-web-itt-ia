@@ -1,0 +1,52 @@
+PROYECTO FINAL IA - ITT - GRUPO 5A
+
+Repositorio público verificado:
+https://github.com/samigonzalezay-bit/agente-web-itt-ia
+
+Equipo:
+Gonzalez Ayala Saul Miguel
+Gonzalez Nonato Nelly Esmeralda
+Zapien Garcia Roberto Manuel
+Docente: Becerra Enriquez Carlos Alberto
+
+ENTREGABLES
+- Reporte_Proyecto_Final_IA_ITT.pdf: reporte paginado con índice exacto y referencias al final.
+- Presentacion_Proyecto_Final_IA_ITT.pptx: diapositivas numeradas y notas de exposición.
+- resultados_pruebas.md: resultados reales y pendientes claramente identificados.
+- Guion_Exposicion_25min_Demo_5min.md: distribución exacta de 25 + 5 minutos.
+- proyecto/: código fuente, respaldos oficiales, assets, pruebas y entorno local.
+
+ABRIR LA DEMO (PowerShell)
+cd "$env:USERPROFILE\Downloads\Entrega_Proyecto_Final_IA_ITT\proyecto"
+$env:ITT_OFFLINE="1"
+.\.venv\Scripts\python.exe app.py
+
+Abrir http://127.0.0.1:7860
+Alternativa: doble clic en proyecto\iniciar_demo.bat
+
+ANTES DE CONSULTAR
+1. En LM Studio cargar google/gemma-4-e4b e iniciar servidor local en puerto 1234.
+2. Verificar: Invoke-RestMethod http://localhost:1234/v1/models
+3. Si el identificador cargado es otro, definir LM_STUDIO_MODEL con el ID exacto mostrado.
+4. Preparar embeddings e índice: .\.venv\Scripts\python.exe rag_engine.py
+5. La primera preparación necesita Internet para descargar embeddings; conservar caché e índice para la exposición.
+
+PENDIENTE REAL
+LM Studio no respondió durante la preparación. No se generaron respuestas institucionales simuladas.
+Los tres rechazos de temas ajenos corresponden al filtro determinista; no son pruebas del modelo.
+Una vez encendido, ejecutar:
+.\.venv\Scripts\python.exe tests/stress_test.py
+.\.venv\Scripts\python.exe scripts/generar_entregables.py
+
+Alternativa: proyecto\ejecutar_pruebas_y_actualizar.bat
+La copia resultados_pruebas.md de esta carpeta y los entregables se actualizan al regenerar.
+Revisar manualmente factualidad, fuentes y vigencia de las respuestas antes de entregar.
+
+FUENTES Y VIGENCIA
+La página oficial de licenciatura indica convocatoria disponible próximamente; no se inventaron fechas.
+Los respaldos tienen URL, fecha UTC y huellas. Documentos 2010/2016 son históricos.
+Se incluyen procedimientos SGC 2026. Ver COBERTURA_FUENTES.md y data/fuentes.json.
+Los nombres completos y el grupo ya están incorporados; no falta completar integrantes.
+
+No se necesitan claves comerciales. El código no incluye pesos de LM Studio en GitHub.
+Un respaldo web no reemplaza la necesidad de tener el modelo y el servidor local activos.
