@@ -1,0 +1,8 @@
+.venv/
+.chroma/
+__pycache__/
+*.pyc
+.env
+*.log
+.cache/
+*.tmp

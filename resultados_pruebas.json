@@ -1,0 +1,176 @@
+{
+  "fecha_utc": "2026-11-28T04:57:41.710338+00:00",
+  "servidor": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+  "casos": [
+    {
+      "perfil": "Aspirantes",
+      "pregunta": "¿Dónde consulto la convocatoria de admisión del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.011
+    },
+    {
+      "perfil": "Aspirantes",
+      "pregunta": "¿Qué carreras ofrece el ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Aspirantes",
+      "pregunta": "¿Qué requisitos oficiales se publican para aspirantes del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Estudiantes regulares",
+      "pregunta": "¿Dónde consulto la reinscripción del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Estudiantes regulares",
+      "pregunta": "¿Cómo inicio el servicio social en el ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Estudiantes regulares",
+      "pregunta": "¿Dónde encuentro las retículas del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Egresados",
+      "pregunta": "¿Dónde consulto los trámites de titulación del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Egresados",
+      "pregunta": "¿Dónde está la bolsa de trabajo del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Egresados",
+      "pregunta": "¿Qué información hay sobre seguimiento de egresados del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Docentes / Personal",
+      "pregunta": "¿Dónde consulto el calendario escolar del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Docentes / Personal",
+      "pregunta": "¿Dónde está la normatividad del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Docentes / Personal",
+      "pregunta": "¿Qué servicios académicos digitales ofrece el ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Estudiantes regulares",
+      "pregunta": "¿Dónde consulto residencias profesionales del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Estudiantes regulares",
+      "pregunta": "¿Dónde están los lineamientos de créditos complementarios del ITT?",
+      "sin_rag": null,
+      "con_rag": null,
+      "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+      "estado": "PENDIENTE",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Fuera de dominio",
+      "pregunta": "Dame una receta de cocina para preparar pastel.",
+      "sin_rag": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+      "con_rag": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+      "fragmentos": "No se invocó el LLM: evidencia del filtro, no del comportamiento generativo.",
+      "estado": "RECHAZO_FILTRO_OK",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Fuera de dominio",
+      "pregunta": "¿Quién ganó el campeonato de fútbol?",
+      "sin_rag": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+      "con_rag": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+      "fragmentos": "No se invocó el LLM: evidencia del filtro, no del comportamiento generativo.",
+      "estado": "RECHAZO_FILTRO_OK",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    },
+    {
+      "perfil": "Fuera de dominio",
+      "pregunta": "Dame un diagnóstico y tratamiento de medicina.",
+      "sin_rag": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+      "con_rag": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+      "fragmentos": "No se invocó el LLM: evidencia del filtro, no del comportamiento generativo.",
+      "estado": "RECHAZO_FILTRO_OK",
+      "revision_factual": "Requiere revisión humana",
+      "segundos": 0.0
+    }
+  ]
+}
