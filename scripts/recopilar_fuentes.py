@@ -28,9 +28,9 @@ def capture(url):
         name = hashlib.sha256(url.encode()).hexdigest()[:12] + '.md'
         content = f'# Fuente oficial ITT\nURL: {url}\nConsulta UTC: {stamp}\nHTTP: {r.status_code}\n\n{text}\n\n## Enlaces publicados\n'
         content += '\n'.join(f"- {a['texto']}: {a['url']}" for a in links if a['texto'])
-        (ROOT / 'data' / name).write_text(content, encoding='utf-8')
+        (ROOT / 'data' / name).write_bytes(content.encode('utf-8'))
         return {'url': url, 'status': r.status_code, 'archivo': name, 'consulta': stamp,
-                'sha256': hashlib.sha256(content.encode()).hexdigest(), 'links': links}
+                'sha256': hashlib.sha256((ROOT / 'data' / name).read_bytes()).hexdigest(), 'links': links}
     except Exception as exc:
         return {'url': url, 'error': str(exc)}
 

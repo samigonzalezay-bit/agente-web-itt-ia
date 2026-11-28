@@ -95,7 +95,8 @@ class RAGEngine:
         self.fingerprint = digest.hexdigest()[:16]
         self.store = Chroma(collection_name='itt_' + self.fingerprint, embedding_function=self.embeddings,
                             persist_directory=str(c.CHROMA_DIR), collection_metadata={'hnsw:space': 'cosine'})
-        if self.store._collection.count() == 0:
+        ready = c.CHROMA_DIR / (self.fingerprint + '.ready')
+        if self.store._collection.count() == 0 or not ready.exists():
             docs = load_hybrid()
             chunks = RecursiveCharacterTextSplitter(chunk_size=c.CHUNK_SIZE, chunk_overlap=c.CHUNK_OVERLAP).split_documents(docs)
             unique = {}
@@ -106,6 +107,8 @@ class RAGEngine:
             for start in range(0, len(ids), 64):
                 batch = ids[start:start + 64]
                 self.store.add_documents([unique[i] for i in batch], ids=batch)
+            # Sólo reutilizar un índice cuya ingesta finalizó; un fallo parcial se reintenta.
+            ready.write_text(str(len(ids)), encoding='utf-8')
         self.retriever = self.store.as_retriever(search_kwargs={'k': c.K})
 
     def retrieve(self, question):

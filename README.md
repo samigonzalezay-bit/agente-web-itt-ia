@@ -35,7 +35,7 @@ Si LM Studio muestra otro identificador, consultar `/models` y definir `$env:LM_
 - `config.py`: parámetros, rutas y URLs verificadas.
 - `prompts.py`: identidad institucional, restricciones y rechazo exacto.
 - `rag_engine.py`: WebBaseLoader + respaldos, RecursiveCharacterTextSplitter (1000/150), embeddings `sentence-transformers/paraphrase-multilingual-mpnet-base-v2`, Chroma persistente y ChatOpenAI a `http://localhost:1234/v1`, temperatura 0, k=4.
-- `scripts/recopilar_fuentes.py` y `scripts/completar_documentos.py`: capturas verificadas y extracción PDF. Ejecutar ambos en ese orden para actualizar; después reconstruir índice. HTTP 200 no demuestra vigencia administrativa.
+- `scripts/recopilar_fuentes.py`, `scripts/completar_documentos.py` y `scripts/ampliar_cobertura.py`: capturas verificadas, extracción PDF, retículas y procedimientos SGC 2026. Ejecutar los tres en ese orden para actualizar; después reconstruir índice. HTTP 200 no demuestra vigencia administrativa.
 - `scripts/generar_entregables.py`: diagramas, PDF y PPTX reproducibles.
 - `tests/stress_test.py`: 14 consultas institucionales + 3 ajenas al dominio.
 - `tests/test_unit.py`: pruebas de política, respaldos y fallos de conexión.

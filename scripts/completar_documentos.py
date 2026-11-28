@@ -25,8 +25,8 @@ def pdf_capture(item):
         name = hashlib.sha256(url.encode()).hexdigest()[:12] + '.md'
         stamp = datetime.now(timezone.utc).isoformat()
         body = f'# {title}\nURL: {url}\nConsulta UTC: {stamp}\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad.\n\n{text}'
-        (ROOT / 'data' / name).write_text(body, encoding='utf-8')
-        return {'url': url, 'status': 200, 'archivo': name, 'consulta': stamp, 'tipo': 'pdf', 'sha256': hashlib.sha256(body.encode()).hexdigest(), 'links': []}
+        (ROOT / 'data' / name).write_bytes(body.encode('utf-8'))
+        return {'url': url, 'status': 200, 'archivo': name, 'consulta': stamp, 'tipo': 'pdf', 'sha256': hashlib.sha256((ROOT / 'data' / name).read_bytes()).hexdigest(), 'links': []}
     except Exception as exc:
         return {'url': url, 'error': str(exc)}
 
