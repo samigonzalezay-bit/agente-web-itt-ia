@@ -102,7 +102,8 @@ def report(results, sources):
         p('Instituto Tecnológico de Tepic · Tecnológico Nacional de México', heading), p('Proyecto final · Inteligencia Artificial · Grupo 5A'),
         Spacer(1,24), p('<b>Integrantes</b><br/>' + '<br/>'.join(TEAM)),
         p('<b>Docente</b><br/>Becerra Enriquez Carlos Alberto'), Spacer(1,20),
-        p('Implementación local con Python, LangChain, Gradio y LM Studio'), p('Fecha de elaboración: 27 de noviembre de 2026 · Fuentes consultadas en UTC: 28 de noviembre de 2026'),
+        p('Implementación local con Python, LangChain, Gradio y LM Studio'), p('Elaboración inicial: 27 de noviembre de 2026 · Fuentes consultadas: 28 de noviembre de 2026 UTC'),
+        p('Actualización técnica: ' + datetime.now().strftime('%d/%m/%Y')),
         p('Proyecto académico independiente. No constituye un canal oficial de atención.')])
     add('Índice', [])
     add('1. Introducción', [
@@ -156,6 +157,13 @@ def report(results, sources):
         Spacer(1,14), p('<b>Interpretación.</b> El código, los respaldos, los diagramas y las pruebas son entregables verificables. No existe evidencia generativa institucional mientras el servidor no esté disponible. Por tanto no se reportan porcentajes de exactitud, reducción de alucinaciones ni ventaja cuantificada del RAG.'),
         p('<b>Cobertura incompleta.</b> Las páginas pueden publicar sólo enlaces o imágenes. La extracción no incluye OCR sistemático ni confirma todos los detalles de seguimiento de egresados y retículas. La respuesta correcta ante datos ausentes es abstenerse o indicar dónde consultar, sin inventar el trámite.'),
         p('<b>Riesgos.</b> El índice puede contener fragmentos redundantes y el filtro léxico puede fallar con paráfrasis. Estas limitaciones deben revisarse con un conjunto de respuestas esperado y evaluación humana del departamento correspondiente.')])
+    if (ASSETS / 'interfaz_gradio_real.png').exists():
+        add('7.1. Resultados · interfaz en ejecución', [
+            p('Se comprobó el arranque real de Gradio, el endpoint /config y las llamadas de chat y comparativa mediante gradio_client. La captura muestra el estado real del servidor generativo: desconectado. No se representa una conversación simulada.'),
+            Image(str(ASSETS / 'interfaz_gradio_real.png'), width=480, height=480),
+            p('Figura 3. Interfaz Gradio en ejecución local en http://127.0.0.1:7860. Captura real durante validación técnica; el diagnóstico de LM Studio es visible. Elaboración propia.', small),
+            p('La recuperación se probó en otro proceso con los pesos locales y sin Internet: 12 consultas, cuatro fragmentos por consulta y URLs oficiales. ChromaDB reabrió sus 1,387 fragmentos persistidos. Los resultados completos se conservan en resultados_recuperacion.md; esta prueba no evalúa factualidad ni generación.'),
+        ])
     comparisons = [['Caso representativo','SIN RAG','CON RAG','Estado']]
     for row in [cases[1], cases[3], cases[6], cases[9], cases[-1]]:
         comparisons.append([row['pregunta'], (row['sin_rag'] or 'No ejecutada')[:190], (row['con_rag'] or 'No ejecutada')[:190], row['estado']])
@@ -250,6 +258,9 @@ def presentation(results, sources):
     # Distribución exacta: 25 minutos de contenido + 5 de demostración.
     slides = [(t,b,m + (0.5 if i in [5,6,9,13] else 0),n,img)
               for i,(t,b,m,n,img) in enumerate(slides,1)]
+    if (ASSETS / 'interfaz_gradio_real.png').exists():
+        slides = [(t,b,m,n,'interfaz_gradio_real.png' if t == 'LM Studio + Gradio' else img)
+                  for t,b,m,n,img in slides]
     if any(c['estado'] == 'EJECUTADA_LLM' for c in results['casos']):
         slides = [(t,[b.replace('LM Studio: pendiente de habilitar','Revisión factual pendiente').replace('Inferencia pendiente de validación','Respuestas por evaluar') for b in bullets],m,n,img)
                   for t,bullets,m,n,img in slides]
@@ -273,7 +284,10 @@ def presentation(results, sources):
                 para.space_after=Pt(18)
             return box
         text(.6,.3,11.7,.8,title,34,bold=True)
-        if image:
+        if image == 'interfaz_gradio_real.png':
+            slide.shapes.add_picture(str(ASSETS/image), Inches(.8), Inches(1.3), height=Inches(5.5))
+            text(7.0,2.0,5.4,3.5,'\n'.join('• '+b for b in bullets),25)
+        elif image:
             slide.shapes.add_picture(str(ASSETS/image), Inches(.55), Inches(1.5), width=Inches(12.2))
         elif index == 17:
             text(.85,1.5,11.5,4.0,

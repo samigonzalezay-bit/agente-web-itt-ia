@@ -1,0 +1,13 @@
+{
+  "comparativa_fuera_dominio": [
+    "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+    "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta.",
+    "Rechazo determinista antes del modelo."
+  ],
+  "comparativa_servidor_desconectado": [
+    "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+    "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+    "La comparación requiere LM Studio; no se generaron respuestas."
+  ],
+  "chat_fuera_dominio": "No dispongo de información oficial suficiente sobre el ITT para responder a esta consulta."
+}

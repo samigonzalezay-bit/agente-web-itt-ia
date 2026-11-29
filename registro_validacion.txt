@@ -1,0 +1,13 @@
+test_backups_exist (test_unit.InstitutionalTests.test_backups_exist) ... ok
+test_exact_refusal (test_unit.InstitutionalTests.test_exact_refusal) ... ok
+test_health_failure (test_unit.InstitutionalTests.test_health_failure) ... ok
+test_offline_loader (test_unit.InstitutionalTests.test_offline_loader) ... C:\Users\sauls\Downloads\Entrega_Proyecto_Final_IA_ITT\proyecto\rag_engine.py:49: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.document_loaders import WebBaseLoader
+ok
+test_out_of_domain (test_unit.InstitutionalTests.test_out_of_domain) ... ok
+test_profiles (test_unit.InstitutionalTests.test_profiles) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.257s
+
+OK

@@ -1,6 +1,6 @@
 # Pruebas comparativas ITT
 
-Fecha UTC: 2026-11-28T04:57:41.710338+00:00
+Fecha UTC: 2026-11-29T18:24:06.069382+00:00
 
 LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError
 
@@ -8,7 +8,7 @@ LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga 
 
 | Perfil | Pregunta | Estado | s |
 |---|---|---|---|
-| Aspirantes | ¿Dónde consulto la convocatoria de admisión del ITT? | PENDIENTE | 0.011 |
+| Aspirantes | ¿Dónde consulto la convocatoria de admisión del ITT? | PENDIENTE | 0.01 |
 | Aspirantes | ¿Qué carreras ofrece el ITT? | PENDIENTE | 0.0 |
 | Aspirantes | ¿Qué requisitos oficiales se publican para aspirantes del ITT? | PENDIENTE | 0.0 |
 | Estudiantes regulares | ¿Dónde consulto la reinscripción del ITT? | PENDIENTE | 0.0 |

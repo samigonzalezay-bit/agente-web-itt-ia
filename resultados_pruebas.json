@@ -1,5 +1,5 @@
 {
-  "fecha_utc": "2026-11-28T04:57:41.710338+00:00",
+  "fecha_utc": "2026-11-29T18:24:06.069382+00:00",
   "servidor": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
   "casos": [
     {
@@ -10,7 +10,7 @@
       "fragmentos": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
       "estado": "PENDIENTE",
       "revision_factual": "Requiere revisión humana",
-      "segundos": 0.011
+      "segundos": 0.01
     },
     {
       "perfil": "Aspirantes",

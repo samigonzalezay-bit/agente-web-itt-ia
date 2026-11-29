@@ -1,0 +1,7 @@
+{
+  "fecha_utc": "2026-11-29T18:21:16.611634+00:00",
+  "unitarias": "6/6 pruebas unitarias aprobadas; incluye cargador sin red y servidor desconectado.",
+  "interfaz": "Arranque real Gradio en 127.0.0.1:7861; /config HTTP 200; dos pestañas verificadas; rechazo y diagnóstico sin LM Studio comprobados.",
+  "indice": "Embeddings descargados y verificados; ChromaDB reabierto sin Internet: 1387 fragmentos, 12/12 consultas con k=4 y fuentes oficiales. No valida generación ni pertinencia factual.",
+  "recuperacion_fecha_utc": "2026-11-29T18:24:00.196967+00:00"
+}

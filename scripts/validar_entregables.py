@@ -11,11 +11,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     pdf = PdfReader(ROOT/'entregables/Reporte_Proyecto_Final_IA_ITT.pdf')
-    assert len(pdf.pages) == 13
+    expected = 14 if (ROOT/'assets/interfaz_gradio_real.png').exists() else 13
+    assert len(pdf.pages) == expected
     for n, page in enumerate(pdf.pages,1):
-        assert f'Página {n} de 13' in page.extract_text()
+        assert f'Página {n} de {expected}' in page.extract_text()
     toc = pdf.pages[1].extract_text()
-    for n in range(3,14):
+    for n in range(3,expected+1):
         title = pdf.pages[n-1].extract_text().splitlines()[1]
         assert title in toc, (n,title)
         assert re.search(re.escape(title)+r'\s*·\s*'+str(n)+r'\b',toc), (n,title)
@@ -37,7 +38,7 @@ def main():
     for record in json.loads((ROOT/'data/fuentes.json').read_text(encoding='utf-8')):
         if record.get('archivo'):
             assert hashlib.sha256((ROOT/'data'/record['archivo']).read_bytes()).hexdigest() == record['sha256']
-    print('OK: 13 páginas numeradas; índice exacto; referencias al final; GitHub; 17 slides numeradas; notas 25+5 min; fuentes íntegras.')
+    print(f'OK: {expected} páginas numeradas; índice exacto; referencias al final; GitHub; 17 slides numeradas; notas 25+5 min; fuentes íntegras.')
 
 
 if __name__ == '__main__':
