@@ -1,13 +1,19 @@
+test_admission_orientation_is_historical_and_cited (test_unit.InstitutionalTests.test_admission_orientation_is_historical_and_cited) ... ok
 test_backups_exist (test_unit.InstitutionalTests.test_backups_exist) ... ok
+test_catalog_lookup_does_not_invent_programs (test_unit.InstitutionalTests.test_catalog_lookup_does_not_invent_programs) ... ok
+test_citations_only_accept_references_in_context (test_unit.InstitutionalTests.test_citations_only_accept_references_in_context) ... ok
+test_context_retains_link_labels (test_unit.InstitutionalTests.test_context_retains_link_labels) ... ok
 test_exact_refusal (test_unit.InstitutionalTests.test_exact_refusal) ... ok
 test_health_failure (test_unit.InstitutionalTests.test_health_failure) ... ok
-test_offline_loader (test_unit.InstitutionalTests.test_offline_loader) ... C:\Users\sauls\Downloads\Entrega_Proyecto_Final_IA_ITT\proyecto\rag_engine.py:49: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
-  from langchain_community.document_loaders import WebBaseLoader
-ok
+test_official_catalog_is_complete_and_grouped (test_unit.InstitutionalTests.test_official_catalog_is_complete_and_grouped) ... ok
+test_offline_loader (test_unit.InstitutionalTests.test_offline_loader) ... ok
 test_out_of_domain (test_unit.InstitutionalTests.test_out_of_domain) ... ok
+test_private_records_are_refused_before_server (test_unit.InstitutionalTests.test_private_records_are_refused_before_server) ... ok
 test_profiles (test_unit.InstitutionalTests.test_profiles) ... ok
+test_routing_keeps_residencias_out_of_convocatoria (test_unit.InstitutionalTests.test_routing_keeps_residencias_out_of_convocatoria) ... ok
+test_topic_paraphrases_are_not_refused (test_unit.InstitutionalTests.test_topic_paraphrases_are_not_refused) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 1.257s
+Ran 14 tests in 0.191s
 
 OK

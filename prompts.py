@@ -15,6 +15,7 @@ No añadas saludos, explicaciones ni fuentes a esa frase de rechazo.
 No afirmes haber realizado trámites. No solicites datos personales.'''
 
 RAG_INSTRUCTIONS = '''Responde sólo con lo que sustentan los fragmentos numerados del CONTEXTO OFICIAL.
+Prioriza el fragmento [1]. No atribuyas a una fuente un dato que aparece en otra.
 Cita al final de cada párrafo con datos: usa el número del fragmento entre corchetes. No añadas URLs ni una sección de fuentes; la aplicación enlaza la cita.
 Si hay una página pertinente pero faltan detalles, indica dónde consultar con su cita y di qué no puedes confirmar. Un enlace no demuestra su contenido.
 No presentes una lista parcial como completa ni supongas vigencia a partir de una captura. Distingue nivel y modalidad de los estudios.

@@ -1,8 +1,12 @@
 """Interfaz local Gradio: chat institucional y comparación controlada."""
 import logging
+import os
+
+for variable in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
+    os.environ.setdefault(variable, '1')
 
 import gradio as gr
-from config import IDENTITY, PROFILES, REFUSAL
+from config import IDENTITY, PROFILES, QUICK_QUESTIONS, REFUSAL
 from rag_engine import get_engine, health, in_domain, is_identity_question
 
 CSS = '''
@@ -78,6 +82,9 @@ def build_app():
                 status = gr.Textbox(value=health()[1], label='LM Studio', interactive=False)
                 gr.Button('Verificar servidor').click(lambda: health()[1], outputs=status)
         with gr.Tab('Asistente virtual'):
+            suggestions = gr.Markdown('**Ejemplos para tu perfil:** ' + ' · '.join(QUICK_QUESTIONS[PROFILES[0]]))
+            profile.change(lambda p: '**Ejemplos para tu perfil:** ' + ' · '.join(QUICK_QUESTIONS[p]),
+                           inputs=profile, outputs=suggestions)
             chatbot = gr.Chatbot(label='Asistente virtual', show_label=False, elem_id='itt-chat', height=480,
                                  placeholder='### ¡Hola! Soy el Asistente Virtual ITT\n\n'
                                              'Pregúntame sobre admisión, oferta educativa, trámites o servicios del Instituto.')
@@ -86,7 +93,7 @@ def build_app():
                              submit_btn='Enviar')
             gr.ChatInterface(chat, chatbot=chatbot, textbox=box, additional_inputs=[profile],
                              fill_height=False, show_progress='full', concurrency_limit=1)
-            gr.HTML('<p class="itt-note">Presiona Enter para enviar. Verifica la vigencia de las convocatorias en su fuente institucional.</p>')
+            gr.HTML('<p class="itt-note">Presiona Enter para enviar. Proyecto académico del equipo RSE; no realiza trámites ni sustituye a los departamentos. No introduzcas datos personales. Verifica la vigencia en la fuente institucional.</p>')
         with gr.Tab('Evaluación técnica (RAG)'):
             question = gr.Textbox(label='Misma pregunta para ambas cadenas')
             run = gr.Button('Comparar', variant='primary')

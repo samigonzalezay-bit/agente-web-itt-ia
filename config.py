@@ -3,6 +3,9 @@ import json
 import os
 from pathlib import Path
 
+for variable in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS'):
+    os.environ.setdefault(variable, '1')
+
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / 'data'
 CHROMA_DIR = ROOT / '.chroma'
@@ -10,12 +13,12 @@ BASE_URL = os.getenv('LM_STUDIO_BASE_URL', 'http://127.0.0.1:1234/v1')
 MODEL = os.getenv('LM_STUDIO_MODEL', 'qwen2.5-1.5b-instruct')
 TEMPERATURE = float(os.getenv('ITT_TEMPERATURE', '0'))
 MAX_OUTPUT_TOKENS = 384
-CONTEXT_TEXT_BUDGET = 1800  # Caracteres de evidencia; el servidor mide los tokens reales.
+CONTEXT_TEXT_BUDGET = 3000  # Caracteres de evidencia; el servidor mide los tokens reales.
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 150
 K = 4
 EMBEDDING_MODEL = 'sentence-transformers/paraphrase-multilingual-mpnet-base-v2'
-EMBEDDING_BACKEND = os.getenv('ITT_EMBEDDINGS_BACKEND', 'huggingface').lower()
+EMBEDDING_BACKEND = os.getenv('ITT_EMBEDDINGS_BACKEND', 'lmstudio').lower()
 LM_EMBEDDING_MODEL = os.getenv('ITT_LM_EMBEDDING_MODEL', 'text-embedding-nomic-embed-text-v1.5')
 OFFICIAL_HOSTS = frozenset({'tepic.tecnm.mx', 'www.tepic.tecnm.mx', 'st03.tepic.tecnm.mx'})
 # Se puede fijar una carpeta descargada para ejecutar totalmente sin Internet.

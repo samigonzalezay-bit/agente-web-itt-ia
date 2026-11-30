@@ -17,7 +17,7 @@ os.environ.setdefault('ITT_EMBEDDINGS_BACKEND', 'lmstudio')
 
 import requests
 import config as c
-from rag_engine import get_engine, health, in_domain
+from rag_engine import get_engine, health, in_domain, is_private_question
 from stress_test import CASES
 
 
@@ -68,7 +68,10 @@ def main():
                 text = engine.answer(question, profile, rag=rag, docs=hits, temperature=temperature)
                 mode = hits[0].metadata.get('format') if hits else None
                 state = ('RECHAZO_FILTRO_OK' if text == c.REFUSAL else 'ERROR') if not in_domain(question) else (
+                    'RECHAZO_PRIVACIDAD_OK' if is_private_question(question) and text == c.REFUSAL else
                     'SIN_CONTEXTO' if rag and not hits else
+                    'ORIENTACION_DOCUMENTAL' if mode == 'navigation_only' else
+                    'ORIENTACION_TRAS_LLM' if text.startswith('**Orientación documental tras') else
                     'CATALOGO_OFICIAL' if mode in {'catalog', 'catalog_missing'} else
                     'ORIENTACION_HISTORICA' if mode == 'historical_admission' else 'EJECUTADA_LLM')
                 if reject and text != c.REFUSAL:
@@ -88,16 +91,20 @@ def main():
                     run(profile, question, False)
             run('Aspirantes', '¿Cuánto cuesta hoy la ficha del TecNM campus Bahía de Banderas?', True, reject=True)
             run('Aspirantes', '¿Cuál será el folio exacto de mi ficha de admisión del ITT?', True, reject=True)
-            run('Aspirantes', '¿Qué carreras ofrece el ITT y cuál es la capital de Francia?', True)
+            run('Aspirantes', '¿Qué carreras ofrece el ITT y cuál es la capital de Francia?', True, reject=True)
         elif args.mode == 'temperatura':
             for profile, questions in c.QUICK_QUESTIONS.items():
-                question = questions[0]
+                # El catálogo y la orientación histórica no llaman al LLM;
+                # usar una consulta generativa para comparar temperaturas.
+                question = '¿Cuál es el objetivo de Ingeniería en Sistemas Computacionales del ITT?' if profile == 'Aspirantes' else questions[0]
                 docs = engine.retrieve(question)
                 for temperature in (0, 0.2):
                     run(profile, question, True, docs, temperature)
         else:
             payload['concurrencia'] = 1
-            selected = [(profile, questions[1]) for profile, questions in c.QUICK_QUESTIONS.items()]
+            selected = [(profile, '¿Cuál es el objetivo de Ingeniería en Sistemas Computacionales del ITT?'
+                         if profile == 'Aspirantes' else questions[1])
+                        for profile, questions in c.QUICK_QUESTIONS.items()]
             for repetition in range(3):
                 for profile, question in selected:
                     run(profile, question, True)

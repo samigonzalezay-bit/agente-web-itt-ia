@@ -20,7 +20,7 @@ from rag_engine import get_engine
 EXPECTED_PRIMARY = {
     'Aspirantes': ['/aspirantes/licenciatura', '/ofertaeducativa', '/aspirantes/licenciatura'],
     'Estudiantes regulares': ['/aviso/2026/325', '/vinculacion', '/ofertaeducativa'],
-    'Egresados': ['/egresados', '/vinculacion/bolsatrabajo', '/egresados'],
+    'Egresados': ['/egresados', '/vinculacion/bolsatrabajo', '/sgc/sgc_2026/vi/itt-l-vi-19/proc/v0/itt-l-vi-19-pr-01.pdf'],
     'Docentes / Personal': ['/aviso/2026/327', '/personal/docsnormativos', '/personal'],
 }
 

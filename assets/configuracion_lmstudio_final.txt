@@ -1,0 +1,5 @@
+﻿
+IDENTIFIER                              MODEL                                   STATUS        SIZE        CONTEXT    PARALLEL    LOAD CONFIG    DEVICE    TTL
+qwen2.5-1.5b-instruct                   qwen2.5-1.5b-instruct                   GENERATING    1.89 GB     4096       1           LM Studio      Local        
+text-embedding-nomic-embed-text-v1.5    text-embedding-nomic-embed-text-v1.5    IDLE          84.11 MB    2048       -           LM Studio      Local        
+

@@ -1,0 +1,18 @@
+{
+  "fecha_utc": "2026-11-30T17:12:29.504633+00:00",
+  "modo": "conexion",
+  "modelo": "qwen2.5-1.5b-instruct",
+  "temperatura_base": 0.0,
+  "casos": [
+    {
+      "estado": "EJECUTADA_LLM",
+      "http": 200,
+      "respuesta": "¡Hola! ¿Cómo estás?",
+      "revision": "Verificar manualmente si está en español.",
+      "segundos": 0.792
+    }
+  ],
+  "conteos": {
+    "EJECUTADA_LLM": 1
+  }
+}

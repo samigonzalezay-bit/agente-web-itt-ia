@@ -25,6 +25,10 @@ def normalize(text):
     return ''.join(x for x in unicodedata.normalize('NFD', text.lower()) if unicodedata.category(x) != 'Mn')
 
 
+def is_private_question(question):
+    return bool(re.search(r'\b(?:folio exacto|mi folio|mis calificaciones|mi expediente|mi nip|mi contrasena)\b', normalize(question)))
+
+
 def is_identity_question(question):
     q = normalize(question).strip(' ¿?¡!.\t\r\n')
     return re.fullmatch(r'(?:quien eres(?: y quien te (?:creo|desarrollo|programo))?|como te llamas|cual es tu (?:nombre|identidad)|quien te (?:creo|desarrollo|programo)|quienes te (?:crearon|desarrollaron)|quien (?:creo|desarrollo) (?:el|al) asistente virtual itt)', q) is not None
@@ -33,7 +37,7 @@ def is_identity_question(question):
 def in_domain(question):
     """Filtro conservador; el prompt es una segunda defensa, no una garantía formal."""
     q = normalize(question)
-    unrelated = r'\b(recetas?|diagnostico medico|medicamentos?|cocinar|campeonato de futbol|tratamiento de medicina)\b'
+    unrelated = r'\b(recetas?|diagnostico medico|medicamentos?|cocinar|campeonato de futbol|tratamiento de medicina|capital de [a-z]+)\b'
     if re.search(unrelated, q):
         return False
     if re.search(r'\b(?:bahia de banderas|tecnologico de (?!tepic\b)[\w]+|campus (?!tepic\b)[\w]+)\b', q) and not re.search(r'\bitt\b|tecnologico de tepic', q):
@@ -45,6 +49,7 @@ def in_domain(question):
 
 # Rutas de entrada comprobadas en el corpus; no sustituyen los fragmentos por respuestas fijas.
 TOPIC_ROUTES = (
+    (r'\b(objetivo|perfil)\b.*\bsistemas computacionales\b', ('/ofertaeducativa/licenciatura/ingenieria-en-sistemas-computacionales',)),
     (r'\b(reinscri\w*)\b', ('/aviso/2026/325', '/estudiantes')),
     (r'\b(reticulas?|plan de estudios)\b', ('/ofertaeducativa', '/ofertaeducativa/licenciatura/*')),
     (r'\b(admision|fichas?|aspirantes?|ingres\w*|convocatoria de licenciatura)\b', ('/aspirantes/licenciatura', '/aspirantes')),
@@ -54,7 +59,7 @@ TOPIC_ROUTES = (
     (r'\b(creditos|actividades) complementari[oa]s\b', ('/personal/docsnormativos', 'lineamiento-para-acreditacion-de-actividades-complementarias.pdf')),
     (r'\btitul\w*\b', ('/egresados', '/tecnologico/sgc/vi', 'lineamiento-para-la-titulacion-integral.pdf')),
     (r'\bbolsa de trabajo\b', ('/vinculacion/bolsatrabajo', '/egresados')),
-    (r'\bseguimiento\b.*\begresados?\b', ('/egresados', 'itt-l-vi-19-pr-01.pdf')),
+    (r'\bseguimiento\b.*\begresados?\b', ('itt-l-vi-19-pr-01.pdf', '/egresados')),
     (r'\bcalendario\b', ('/aviso/2026/327', '/tecnologico/calendario')),
     (r'\bnormatividad\b', ('/personal/docsnormativos', '/personal')),
     (r'\b(servicios? academicos?|nexo|eve)\b', ('/personal', '/tecnologico/sgc/ac')),
@@ -200,13 +205,17 @@ def evidence_context(docs, budget):
         allowance = max(1, budget * weight // sum(weights))
         # Usar primero el cuerpo de la página, donde están las afirmaciones y sus fechas.
         text = doc.page_content.split('Enlaces institucionales publicados:', 1)[0]
-        text = '\n'.join(line for line in text.splitlines() if not re.search(r'https?://', line))
+        # Conservar el nombre de los enlaces: eliminar toda la línea perdía
+        # evidencia de navegación (por ejemplo, el título de un lineamiento).
+        text = re.sub(r'https?://\S+', '', text)
+        text = '\n'.join(line for line in text.splitlines()
+                         if line.strip() not in {'Inicio', '»', '1 / 1', '100%', 'Cargando documento...'})
         if not text.strip():
             text = 'Referencia institucional sin texto adicional.'
         if len(text) > allowance:
             text = text[:allowance].rsplit(maxsplit=1)[0] + ' […]'
         captured = doc.metadata.get('captured_at', 'carga web')
-        blocks.append(f'[{i}] Captura: {captured}\n{text}')
+        blocks.append(f'[{i}] Página institucional: {urlsplit(doc.metadata["source"]).path}\nCaptura histórica: {captured}\n{text}')
     return '\n\n'.join(blocks)
 
 
@@ -385,7 +394,20 @@ class RAGEngine:
             return []
         # Reserva un resultado de la fuente principal y completa por similitud dentro del tema.
         vector = self.embeddings.embed_query(question)
-        primary = self.store.similarity_search_by_vector(vector, k=1, filter={'source': sources[0]})
+        # Una captura breve de la página principal evita que un bloque de
+        # enlaces de navegación desplace al texto institucional de esa fuente.
+        snapshot = verified_snapshot(sources[0])
+        if snapshot and urlsplit(sources[0]).path.lower().rstrip('/') == '/vinculacion':
+            # Evitar confundir las oficinas y extensiones de servicio social y residencias.
+            if re.search(r'\bresidencias?\b', normalize(question)):
+                match = re.search(r'Residencias profesionales\n(.*?)(?:\nBolsa de trabajo|\Z)', snapshot.page_content, re.S)
+            else:
+                match = re.search(r'Servicio social\n(.*?)(?:\nResidencias profesionales|\Z)', snapshot.page_content, re.S)
+            if match:
+                snapshot.page_content = match.group(0)
+        if snapshot and re.search(r'\breticulas?\b', normalize(question)) and 'reticula' not in normalize(snapshot.page_content):
+            snapshot.metadata['format'] = 'navigation_only'
+        primary = [snapshot] if snapshot else self.store.similarity_search_by_vector(vector, k=1, filter={'source': sources[0]})
         remaining = self.store.similarity_search_by_vector(vector, k=c.K, filter={'source': {'$in': sources}})
         docs = {(d.metadata['source'], d.page_content): d for d in primary + remaining}
         return list(docs.values())[:c.K]
@@ -394,6 +416,8 @@ class RAGEngine:
         if is_identity_question(question):
             return c.IDENTITY
         if not in_domain(question):
+            return c.REFUSAL
+        if is_private_question(question):
             return c.REFUSAL
         if len(question) > 800:
             return 'Por favor, formula una consulta institucional más breve (hasta 800 caracteres).'
@@ -415,6 +439,9 @@ class RAGEngine:
             docs = self.retrieve(question) if docs is None else docs
             if not docs:
                 return c.REFUSAL
+            if docs[0].metadata.get('format') == 'navigation_only':
+                return with_sources('**Orientación documental:** consulta la oferta educativa para identificar la carrera [1]. '
+                                    'La captura disponible no permite confirmar el contenido ni la disponibilidad de sus retículas [1].', docs, [1])
             if docs[0].metadata.get('format') == 'historical_admission':
                 orientation = admission_orientation(docs[0])
                 if orientation:
@@ -423,9 +450,18 @@ class RAGEngine:
         chain = self.rag_chain if rag else self.simple_chain
         for attempt in range(2 if rag else 1):
             if rag:
-                values['context'] = evidence_context(docs, c.CONTEXT_TEXT_BUDGET // (attempt + 1))
-                values['format_note'] = ('Responde en una frase con la cita del fragmento pertinente al final. '
-                                         'No repitas etiquetas de captura ni agregues otra sección.')
+                # Para orientación básica basta la fuente prioritaria; no mezclar
+                # datos secundarios ni sus citas con los de otra página.
+                selected = docs[:1]
+                values['context'] = evidence_context(selected, c.CONTEXT_TEXT_BUDGET // (attempt + 1))
+                values['format_note'] = ('Responde con UNA sola frase breve, respaldada por el fragmento [1] si es pertinente, '
+                                         'y termina con la cita correspondiente. No agregues introducciones, listas ni recomendaciones inventadas. '
+                                         'No copies rutas, etiquetas de captura ni direcciones. Si preguntan dónde, nombra el título de la página. '
+                                         'No afirmes que hay retículas si el texto no las menciona. No completes detalles por memoria.')
+                if re.search(r'\bservicio social\b', normalize(question)):
+                    values['format_note'] += ' Menciona sólo el requisito de créditos y la guía de MI TEC si figuran en el texto; no inventes pasos. Usa la condición «si cumples», nunca presupongas que el usuario ya cumple los créditos.'
+                if re.search(r'\bservicios? academicos?\b', normalize(question)):
+                    values['format_note'] += ' Las líneas de servicios son entradas independientes, NO equivalencias. Copia los nombres sin interpretar siglas ni añadir paréntesis.'
             message = chain.invoke(values, config=settings)
             reason = message.response_metadata.get('finish_reason') or message.response_metadata.get('stop_reason')
             logger.info('LM Studio: finish_reason=%s, uso=%s', reason, message.usage_metadata)
@@ -435,12 +471,21 @@ class RAGEngine:
             if not result:
                 raise RuntimeError('LM Studio devolvió una respuesta vacía.')
             if c.REFUSAL in result:
+                if rag and preferred_sources(question, self.sources):
+                    return with_sources('**Orientación documental tras abstención del modelo:** puedo remitirte a la fuente institucional recuperada [1], '
+                                        'pero no confirmar con esta respuesta los detalles solicitados [1].', docs[:1], [1])
                 return c.REFUSAL
             if not rag:
                 return result
-            references = cited_sources(result, len(docs))
+            if re.search(r'\bservicios? academicos?\b', normalize(question)) and re.search(r'\b(?:SGC|SDPC|PRODEP)\s*\(', result):
+                continue  # El respaldo enumera servicios, no define esas siglas.
+            references = cited_sources(result, len(selected))
             if references:
-                return with_sources(result, docs, references)
+                # La captura es histórica incluso si el LLM omite esa advertencia.
+                return with_sources('**Información del respaldo histórico:**\n\n' + result, selected, references)
+        if rag and preferred_sources(question, self.sources):
+            return with_sources('**Orientación documental tras validación de salida:** consulta la fuente institucional recuperada [1]. '
+                                'La respuesta generada no superó los controles de formato; no se publican sus detalles [1].', docs[:1], [1])
         return c.REFUSAL if rag else 'El modelo alcanzó su límite de generación. Prueba una pregunta más concreta.'
 
     def compare(self, question, profile):

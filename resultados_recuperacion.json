@@ -1,285 +1,246 @@
 {
-  "fecha_utc": "2026-11-29T18:24:00.196967+00:00",
-  "indice": "109a9816a3303d07",
-  "fragmentos_persistidos": 1387,
-  "inicializacion_s": 18.811,
+  "fecha_utc": "2026-11-30T17:29:28.841835+00:00",
+  "indice": "581b1ded9daacb57",
+  "fragmentos_persistidos": 1269,
+  "inicializacion_s": 3.281,
   "casos": [
     {
       "perfil": "Aspirantes",
       "pregunta": "¿Dónde consulto la convocatoria de admisión del ITT?",
-      "segundos": 0.123,
+      "segundos": 0.004,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf",
-          "texto": "# ITT-L-VI-20-RG-03 - ASIGNACIÓN DE ASESOR INTERNO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:12.426865+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf",
-          "texto": "# ITT-L-VI-20-RG-01 - SOLICITUD DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.777977+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/aspirantes/licenciatura",
+          "texto": "Inicio\n»\nAspirantes\n»\nLicenciatura\nConvocatoria Licenciatura\nConvocatoria disponible proximamente\nLa convocatoria para Licenciatura estara disponible en breve. Te invitamos a estar pendiente de esta pagina.\nVolver a Aspirantes"
         }
       ]
     },
     {
       "perfil": "Aspirantes",
       "pregunta": "¿Qué carreras ofrece el ITT?",
-      "segundos": 0.034,
+      "segundos": 0.003,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-07.pdf",
-          "texto": "# ITT-L-VI-20-RG-07 - EVALUACIÓN Y SEGUIMIENTO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-07.pdf\nConsulta UTC: 2026-11-28T05:03:18.242528+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-08.pdf",
-          "texto": "# ITT-L-VI-20-RG-08 - EVALUACIÓN DEL INFORME TÉCNICO FINAL DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-08.pdf\nConsulta UTC: 2026-11-28T05:03:18.496915+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/ofertaeducativa",
+          "texto": "**Licenciaturas e ingenierías escolarizadas [1]**\n- Arquitectura\n- Ingeniería Bioquímica\n- Ingeniería Civil\n- Ingeniería Eléctrica\n- Ingeniería en Gestión Empresarial\n- Ingeniería en Sistemas Computacionales\n- Ingeniería Industrial\n- Ingeniería Mecatrónica\n- Ingeniería Química\n- Licenciatura en Administración\n\n**Licenciaturas e ingenierías no escolarizadas [1]**\n- Ingeniería en Gestión Empresarial\n- Ingeniería en Sistemas Computacionales TecNM Virtual\n- Ingeniería Industrial TecNM Virtual\n\n**Posgrado: maestrías [1]**\n- Maestría en Ciencias en Alimentos\n- Maestría en Vivienda y Entorno Habitable\n\n**Posgrado: doctorados [1]**\n- Doctorado en Ciencias en Alimentos"
         }
       ]
     },
     {
       "perfil": "Aspirantes",
       "pregunta": "¿Qué requisitos oficiales se publican para aspirantes del ITT?",
-      "segundos": 0.037,
+      "segundos": 0.003,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/TPC/normativos/2016/Manual-de-Lineamientos-TecNM.pdf",
-          "texto": "el semestre. \n13.4.5.5 Debe aceptar las condiciones académico-administrativas establecidas en \nel Instituto para tal efecto, antes de iniciar el curso en la fecha \ncorrespondiente. \n13.4.5.6 Debe hacer por escrito la solicitud de baja, dentro de las primeras cinco \nsesiones de clase, a la División de Estudios Profesionales con copia al \nDepartamento de Servicios Escolares o sus equivalentes en los Institutos \nTecnológicos Descentralizados; transcurrido este periodo no procede la \nsolicitud. \n13.4.5.7 Debe evaluar al (a la) profesor(a) de cada una de las asignaturas \ncursadas."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf",
-          "texto": "A desarrollarse en la empresa: \n \nInstituto Tecnológico de Tepic \nBanco de  \nProyectos \n  Propuesta  \npropia   Trabajador \n \nSolicitud de Residencia Profesional \n \nCódigo: ITT-L-VI-20-RG-01 \n \nReferencia a la Norma ISO 9001:2015: \nFecha de revisión: \n13-abril-2026 \n \nRevisión: 0  \n \nPágina: 1 de 3"
-        },
-        {
-          "fuente": "https://tepic.tecnm.mx/tecnologico/sgc/CT",
-          "texto": "Inicio\n»\nAcerca de\n»\nSistema de Gestión de Calidad\n»\nProceso de Certificación Académica y Titulación\nProceso de Certificación Académica y Titulación\nVALIDACIÓN SEGUNDA LENGUA\nProcedimientos\nITT-L-CT-22-PR-01 - VALIDACIÓN SEGUNDA LENGUA\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-L-CT-22-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nGENERAR CERTIFICADO\nProcedimientos\nITT-L-CT-23-PR-01 - GENERAR CERTIFICADO\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-L-CT-23-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nRegistros\nITT-L-CT-23-RG-01 - CERTIFICADO DE ESTUDIOS\n(\n)\nACTO DE RECEPCIÓN\nProcedimientos\nITT-L-CT-24-PR-01 - ACTO DE RECEPCIÓN\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-L-CT-24-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nRegistros\nITT-L-CT-24-IT-01 - GUIA ACTO PROTOCOLARIO\n(\n)\n(Editable)\n(\n)\nITT-L-CT-24-RG-02 - SOLICITUD DE ACTO PROTOCOLARIO\n(\n)\n(Editable)\n(\n)\nITT-L-CT-24-RG-03 - OFICIO DE REGISTRO DE PROYECTO\n(\n)\n(Editable)\n(\n)\nITT-L-CT-24-RG-04 - OFICIO DE LIBERACIÓN DE PROYECTO\n(\n)"
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf",
-          "texto": "# ITT-L-VI-20-RG-03 - ASIGNACIÓN DE ASESOR INTERNO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:12.426865+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/aspirantes/licenciatura",
+          "texto": "Inicio\n»\nAspirantes\n»\nLicenciatura\nConvocatoria Licenciatura\nConvocatoria disponible proximamente\nLa convocatoria para Licenciatura estara disponible en breve. Te invitamos a estar pendiente de esta pagina.\nVolver a Aspirantes"
         }
       ]
     },
     {
       "perfil": "Estudiantes regulares",
       "pregunta": "¿Dónde consulto la reinscripción del ITT?",
-      "segundos": 0.038,
+      "segundos": 0.04,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/aviso/2026/325",
+          "texto": "Inicio\n»\nAvisos\n»\n2026\n»\n325\nAviso No. 325\nConv. Proceso de Reinscripcion Ago-Dic 2026\n31 de julio de 2026 - 28 de agosto de 2026\nConvocatoria-Reinscripción-AGOSTO-2026.pdf\n1 / 1\n100%\nCargando documento..."
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf",
-          "texto": "# ITT-L-VI-20-RG-03 - ASIGNACIÓN DE ASESOR INTERNO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:12.426865+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/aviso/2026/325",
+          "texto": "Inicio\n»\nAvisos\n»\n2026\n»\n325\nAviso No. 325\nConv. Proceso de Reinscripcion Ago-Dic 2026\n31 de julio de 2026 - 28 de agosto de 2026\nConvocatoria-Reinscripción-AGOSTO-2026.pdf\n1 / 1\n100%\nCargando documento...\n\nEnlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Avisos: https://tepic.tecnm.mx/aviso/\n- 2026: https://tepic.tecnm.mx/aviso/2026/"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf",
-          "texto": "# ITT-L-VI-20-RG-01 - SOLICITUD DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.777977+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/estudiantes",
+          "texto": "Información para estudiantes del Instituto Tecnológico de Tepic\nInicio\n»\nEstudiantes\nInformación para estudiantes\nSitios de interés\nNEXO\nEVE (Entorno Virtual de Educación del ITT)\nBiblioteca Electrónica\nBecas\nBecas del gobierno federal\nMovilidad\nPeriodos para realizar equivalencias, movilidad y traslados:\nDurante el mes de mayo y noviembre del año en curso\nInformes:\nEfrain Mendez Flores\nCoordinador de Movilidad\ncoordinacion.movilidad@ittepic.edu.mx\nTel. 311 211 94 00 ext. 214 o 215\nDocumentación para estudiantes\nReglamento\nRecuperación de contraseñas\nReglamento del Centro de Información\nProtocolo IT Tepic Contra cualquier tipo de violencia de género\nSeguro Escolar (IMSS & THONA)\nLineamiento de traslado estudiantil\nLineamiento para la convalidación de estudios\nLineamiento para la movilidad estudiantil\nLineamiento para la resolución de equivalencia de estudios\nLineamiento para la movilidad estudiantil\nLineamiento para la revalidación de estudios"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/estudiantes",
+          "texto": "- Reglamento del Centro de Información: https://st03.tepic.tecnm.mx/doc/REGLAMENTO_DEL_CENTRO_DE_INFORMACION_2013.pdf\n- Protocolo IT Tepic Contra cualquier tipo de violencia de género: https://st03.tepic.tecnm.mx/docs/Protocolo_ITTepic_Contra_cualquier_tipo_de_violencia_de_genero.pdf\n- Seguro Escolar (IMSS & THONA): https://tepic.tecnm.mx/estudiantes/seguroEscolar\n- Lineamiento de traslado estudiantil: https://st03.tepic.tecnm.mx/Informacion_para_estudiantes/Capitulo_06_Lineamiento_de_traslado_estudiantil.pdf\n- Lineamiento para la convalidación de estudios: https://st03.tepic.tecnm.mx/Informacion_para_estudiantes/Capitulo_07_Lineamiento_para_la_convalidacion_de_estudios.pdf\n- Lineamiento para la movilidad estudiantil: https://st03.tepic.tecnm.mx/Informacion_para_estudiantes/Capitulo_08_Lineamiento_para_la_movilidad_estudiantil.pdf"
         }
       ]
     },
     {
       "perfil": "Estudiantes regulares",
       "pregunta": "¿Cómo inicio el servicio social en el ITT?",
-      "segundos": 0.031,
+      "segundos": 0.066,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/RGTS/V0/ITT-L-VI-18-RG-03.pdf",
-          "texto": "# ITT-L-VI-18-RG-03 - CARTA DE PRESENTACIÓN DE SERVICIO SOCIAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/RGTS/V0/ITT-L-VI-18-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:04.386074+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/PROC/V0/ITT-L-VI-18-PR-01.pdf",
-          "texto": "# ITT-L-VI-18-PR-01 - SERVICIO SOCIAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/PROC/V0/ITT-L-VI-18-PR-01.pdf\nConsulta UTC: 2026-11-28T05:02:58.231820+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/vinculacion",
+          "texto": "Servicio social\nSi ya cumples con el\n65% de créditos\naprobados puedes realizar tu Servicio\nSocial.\nGuía para inicia el trámite del Servicio Social dentro de la plataforma MI TEC\nDisponibilidad de lugares para la\nrealización del servicio social\nInformes: Oficina de Servicio Social en el Departamento de Gestión Tecnológica y\nVinculación.\nTeléfono: (311) 211 94 00 ext. 324.\nResidencias profesionales"
         },
         {
           "fuente": "https://st03.tepic.tecnm.mx/TPC/vinculacion/Guia-instructivo-para-realizar-el-Servicio-Social-en-la-plataforma-MI-TEC.html",
           "texto": "INSTITUT\nO TECNOLÓGICO DE T\nEPIC\nDEPARTAMENTO\nDE GESTIÓN TECNOLÓGICA\nY VINCULACIÓN\nGUÍA PARA\nINICIAR EL TRÁ\nMITE DE SERVICIO SOCIAL\nDENTRO DE LA\nPL\nATA\nFORM\nA\nMI TEC\nhttps://mitec.ittepic.edu\n.mx\nLEE\nCUIDADO\nSAMEN\nTE\nLA SIGUIEN\nTE IN\nFORMACIÓN\nREFEREN\nTE\nA\nL\nCUMPLIMIENTO\nDE TU\nSERVICIO\nSOCIAL\n¿DONDE\nSE PUED\nE\nREALIZAR EL SERVICIO\nSOCIAL ?\nSI\nNO\n¿CÓMO INICIAR TU SERVICIO\nSOCIAL?\nCOMPLETA\nTU\nSOLICITUD\nDE\nSERVIC\nIO\nSOCI\nAL\nDESDE\nEL\nPORTAL\nDE\nMI\nTEC\nESTA\nSERÁ\nVALIDA\nDA\nPOR\nLA\nOFICINA\nDE\nSERVICIO\nSO\nCIAL\nY\nDEBER\nÁS\nESPERAR\nUN\nLAPSO\nDE\n3\nDÍAS\nHÁ\nBILES\nPA\nRA\nQ\nU\nE\nTU\nCARTA\nDE\nPRESENTACIÓN\nSEA\nAPROBA\nDA\nY\nFIRMADA\n.\nEL PRIMER PAS\nO ES LLENAR\nT\nU\nSOLICI\nTUD\nDE SERVICIO\nSOCIAL\nQUE EN\nCONTRARÁS\nEN LA\nPLATAFORMA:\nhttps://\nmitec.ittepi\nc.edu.mx\nEN EL APARTADO\nM\nI\nSERVICIO SOCIAL\nUNA VEZ QUE TENGAS\nTU CARTA\nDE PRESENTACIÓN,\nDEBES\nREUNIR LOS\nSIGUIENTES\nDOCUMENTOS:\nRecuer\nda\nque estos\ndocum\nentos\nlos encuentras\nen la plataforma\nhttps://mit\ne\nc.itt\nepic.ed\nu.mx/\n1-\nCarta\nde\nPrese\nntación\nSe\nl\nlad\na\ny"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/RGTS/V0/ITT-L-VI-18-RG-01.pdf",
-          "texto": "# ITT-L-VI-18-RG-01 - PROGRAMA SEMESTRAL DE TRABAJO DE SERVICIO SOCIAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/RGTS/V0/ITT-L-VI-18-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:01.812367+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://st03.tepic.tecnm.mx/TPC/vinculacion/Guia-instructivo-para-realizar-el-Servicio-Social-en-la-plataforma-MI-TEC.html",
+          "texto": "SATISFACTORIAMENTE\nTU TRÁ\nM\nITE,\nL\nA OFICINA\nDE SERVICIO SOCIAL\nTE\nGENERARÁ\nUNA\nCONSTANCIA\nDE SERVICI\nO\nSOCIAL\nMEDIANTE\nLA\nPLATAFORMA\nDE\nMI TEC\nAHORA\nQUE\nYA\nCONOCES\nLA\nIMPORTANCI\nA\nY\nEL\nPROCE\nSO\nDE\nESTE\nTRÁMITE\n,\nH\nAZ\nTU\nSOLICIT\nUD\nDE\nINI\nCIO\nEN\nLA\nPLATAFORMA\nMI\nTEC\nhttps://mi\ntec.it\nt\nepic.edu.mx\nLic.\nA\nlfredo He\nr\nnández\nNol\nasco\nJefe de Oficina de Servicio\nSocial y\nDesarrollo\nComunit\nario\nserviciosocial@itte\npi\nc.edu.mx\nFacebook\nServicio_SocialITT\nepic\n311  211 94 00 Ext. 324\nPASO 1\n:  ACCEDER  A\n:   https://mite\nc\n.itte\npic.edu.mx\nINGRESA\nR\nCON\nNÚMERO\nDE\nCONTROL\nESCOLAR\nACCEDER\nCON NIP\nPASO 2\n:  UNA VE\nZ\nQUE\nCOLO\nCAS\nT\nE\nTU No. DE\nCONTROL\nY\nT\nU CONTRASEÑA\nO\nNIP , DAR\nCLICK\nEN\nINGRESAR\nHACER\nCLICK\nES MUY IMPORTANTE\nQUE UTI\nLICES\nTU CORREO INSTITUCIO\nNAL\nEN\nTODO EL PROCESO\nTU NIP DEBE\nSER EL MISMO\nQUE UTILIZAS\nE\nN\nEL\nSISTE\nM\nA\nSII\nINGRESA\nR\nA\nMI\nSERVICIO\nSOCIAL\nPASO 3:\nAL INGRESAR SE OBSERVAN\nVARIAS OPCIONES,\nDE\nBERÁS\nDAR\nCLICK EN  EL\nAPARTADO\nMI SERVICIO\nSOCIAL\nRECU\nERDA QUE\nPA"
+        },
+        {
+          "fuente": "https://tepic.tecnm.mx/vinculacion",
+          "texto": "Vinculación del Instituto Tecnológico de Tepic\nInicio\n»\nVinculación\nVinculación\nServicio social\nSi ya cumples con el\n65% de créditos\naprobados puedes realizar tu Servicio\nSocial.\nGuía para inicia el trámite del Servicio Social dentro de la plataforma MI TEC\nDisponibilidad de lugares para la\nrealización del servicio social\nInformes: Oficina de Servicio Social en el Departamento de Gestión Tecnológica y\nVinculación.\nTeléfono: (311) 211 94 00 ext. 324.\nResidencias profesionales\nSi ya concluiste tu Servicio Social y de acuerdo a tu carga académica, puedes realizar tu\nResidencia Profesional.\nDisponibilidad de lugares para la\nrealización\nde la Residencia Profesional\nInformes: Oficina de Residencias Profesionales en el Departamento de Gestión Tecnológica y\nVinculación. Teléfono: (311) 211 94 00 ext. 323. Horario de 09 a 16 h.\nBolsa de trabajo\nBolsa de Trabajo"
         }
       ]
     },
     {
       "perfil": "Estudiantes regulares",
       "pregunta": "¿Dónde encuentro las retículas del ITT?",
-      "segundos": 0.038,
+      "segundos": 0.043,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/ofertaeducativa",
+          "texto": "Oferta educativa del Instituto Tecnológico de Tepic\nInicio\n»\nOferta educativa\nOferta educativa\nLicenciaturas\nEscolarizadas\nArquitectura\nIngeniería Bioquímica\nIngeniería Civil\nIngeniería Eléctrica\nIngeniería en Gestión Empresarial\nIngeniería en Sistemas Computacionales\nIngeniería Industrial\nIngeniería Mecatrónica\nIngeniería Química\nLicenciatura en Administración\nNo escolarizadas\nIngeniería en Gestión Empresarial\nIngeniería en Sistemas Computacionales TecNM Virtual\nIngeniería Industrial TecNM Virtual\nMaestrías\nMaestría en Ciencias en Alimentos\nMaestría en Vivienda y Entorno Habitable\nDoctorados\nDoctorado en Ciencias en Alimentos"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-quimica",
+          "texto": "Enlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Licenciatura: https://tepic.tecnm.mx/ofertaeducativa/licenciatura\n- 180.0 KB: https://st03.tepic.tecnm.mx/files/asignaturas/ACA-0909_Taller_de_Investigacion_I.pdf\n- 180.6 KB: https://st03.tepic.tecnm.mx/files/asignaturas/ACA-0907_Taller_de_Etica.pdf\n- 178.9 KB: https://st03.tepic.tecnm.mx/files/asignaturas/ACC-0906_Fundamentos_de_Investigacion.pdf"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf",
-          "texto": "# ITT-L-VI-20-RG-01 - SOLICITUD DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.777977+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/ofertaeducativa/licenciatura/licenciatura-en-administracion",
+          "texto": "Enlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Licenciatura: https://tepic.tecnm.mx/ofertaeducativa/licenciatura\n- 178.2 KB: https://st03.tepic.tecnm.mx/files/asignaturas/LAC-1035_Teoria_General_de_la_Administracion_OK_2016.pdf\n- 191.7 KB: https://st03.tepic.tecnm.mx/files/asignaturas/LAV-1025_Informatica_para_la_Administracion_OK_2016.pdf\n- 180.6 KB: https://st03.tepic.tecnm.mx/files/asignaturas/ACA-0907_Taller_de_Etica.pdf"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-19/PROC/V0/ITT-L-VI-19-PR-01.pdf",
-          "texto": "# ITT-L-VI-19-PR-01 - SEGUIMIENTO DE EGRESADOS\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-19/PROC/V0/ITT-L-VI-19-PR-01.pdf\nConsulta UTC: 2026-11-28T05:02:57.164561+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/ofertaeducativa/licenciatura/ingenieria-industrial",
+          "texto": "Enlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Licenciatura: https://tepic.tecnm.mx/ofertaeducativa/licenciatura\n- 178.9 KB: https://st03.tepic.tecnm.mx/files/asignaturas/ACC-0906_Fundamentos_de_Investigacion.pdf\n- 177.3 KB: https://st03.tepic.tecnm.mx/files/asignaturas/INC-1009_ELECTRICIDAD_Y_ELECTRONICA_INDUSTRIAL_v2.pdf\n- 180.6 KB: https://st03.tepic.tecnm.mx/files/asignaturas/ACA-0907_Taller_de_Etica.pdf"
         }
       ]
     },
     {
       "perfil": "Egresados",
       "pregunta": "¿Dónde consulto los trámites de titulación del ITT?",
-      "segundos": 0.038,
+      "segundos": 0.051,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/egresados",
+          "texto": "Información para egresados del Instituto Tecnológico de Tepic\nInicio\n»\nEgresados\nInformación para egresados\nTrámites\nProcedimientos para egresados\nRecepción profesional\nTítulo y cédula profesional\nTítulos\nListado de títulos por entregar\nAbril de 2019\nMarzo de 2019\nBolsa de trabajo\nOportunidades para trabajar\nBolsa de trabajo del IT Tepic\nBolsa de trabajo del\nTecNM"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/tecnologico/sgc/VI",
+          "texto": ")\nRegistros\nITT-T-VI-34-RG-01 - SOLICITUD DE VISITAS A EMPRESAS\n(\n)\n(Editable)\n(\n)\nITT-T-VI-34-RG-02 - OFICIO DE SOLICITUD DE VISITAS A EMPRESAS\n(\n)\n(Editable)\n(\n)\nITT-T-VI-34-RG-03 - PROGRAMA SEMESTRAL DE VISITAS ACEPTADAS\n(\n)\n(Editable)\n(\n)\nITT-T-VI-34-RG-04 - PRESENTACIÓN Y AGRADECIMIENTO DE VISITAS A EMPRESAS\n(\n)\n(Editable)\n(\n)\nITT-T-VI-34-RG-05 - REPORTE DE RESULTADOS E INCIDENTES EN VISITA\n(\n)\n(Editable)\n(\n)\nITT-T-VI-34-RG-06 - LISTA DE ESTUDIANTES AUTORIZADOS\n(\n)\n(Editable)\n(\n)\nITT-T-VI-34-RG-07 - CONCENTRADO SEMESTRAL DE VISITAS A EMPRESAS\n(\n)\n(Editable)\n(\n)"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf",
-          "texto": "# ITT-L-VI-20-RG-03 - ASIGNACIÓN DE ASESOR INTERNO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:12.426865+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://st03.tepic.tecnm.mx/TPC/normativos/2010/Lineamiento-para-la-Titulacion-Integral.pdf",
+          "texto": "4.4.4. Participa como presidente en el acto protocolario de la Titulación \nintegral.  \n4.4.5. Decide en colaboración con el estudiante la estructura y el contenido \ndel informe final considerando las características del tema. En caso \nde la Residencia Profesional, deberá ser un tema  acorde a su perfil \nprofesional, en cuyo caso no se deberá modificar el informe técnico \npara su Titulación integral (Anexo I). \n \n4.5. De los Revisores \n4.5.1. Revisa el informe del proyecto y comunica al estudiante de las \nsugerencias para mejorar el contenido y/o presentación del mismo.  \n4.5.2. Emite visto bueno del informe del proyecto y lo entrega al \nDepartamento Académico o su equivalente en los Institutos \nTecnológicos Descentralizados, en un periodo no mayor a 10 días \nhábiles a partir de su designación por el Jefe de Departamento \nAcadémico correspondiente. \n4.5.3. Participa como sinodal en el acto protocolario de Titulación integral."
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf",
-          "texto": "# ITT-L-VI-20-RG-01 - SOLICITUD DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.777977+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/tecnologico/sgc/VI",
+          "texto": "- ITT-P-VI-21-PR-01 - MOVILIDAD DE POSGRADO: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-P-VI-21/PROC/V0/ITT-P-VI-21-PR-01.pdf\n- ITT-P-VI-21-RG-01 - INFORME DE ACTIVIDADES REALIZADAS MOVILIDAD: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-P-VI-21/RGTS/V2/ITT-P-VI-21-RG-01.pdf\n- ITT-P-VI-21-RG-02 - PLAN DE TRABAJO MOVILIDAD: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-P-VI-21/RGTS/V0/ITT-P-VI-21-RG-02.pdf\n- ITT-T-VI-34-PR-01 - VISITA A EMPRESAS: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-T-VI-34/PROC/V0/ITT-T-VI-34-PR-01.pdf\n- ITT-T-VI-34-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-T-VI-34/ANX/V0/ITT-T-VI-34-AN-01.xlsx\n- ITT-T-VI-34-RG-01 - SOLICITUD DE VISITAS A EMPRESAS: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-T-VI-34/RGTS/V0/ITT-T-VI-34-RG-01.pdf\n- ITT-T-VI-34-RG-02 - OFICIO DE SOLICITUD DE VISITAS A EMPRESAS: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-T-VI-34/RGTS/V0/ITT-T-VI-34-RG-02.pdf"
         }
       ]
     },
     {
       "perfil": "Egresados",
       "pregunta": "¿Dónde está la bolsa de trabajo del ITT?",
-      "segundos": 0.033,
+      "segundos": 0.036,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/vinculacion/bolsaTrabajo",
+          "texto": "Bolsa de trabajo del Instituto Tecnológico de Tepic\nInicio\n»\nVinculación\n»\nBolsa de trabajo\nBolsa de Trabajo\nSi eres egresado del Instituto Tecnológico de Tepic y no has tenido la oportunidad de encontrar trabajo te presentamos algunas opciones:\nPara mayores informes en la oficina de Residencias Profesionales en el Departamento de Gestión Tecnológica y Vinculación.\nTeléfono: (311)211 94 00 ext. 323. Horario de 13 a 21 hrs."
         },
         {
           "fuente": "https://tepic.tecnm.mx/vinculacion/bolsaTrabajo",
-          "texto": "# Fuente oficial ITT\nURL: https://tepic.tecnm.mx/vinculacion/bolsaTrabajo\nConsulta UTC: 2026-11-28T04:55:57.964725+00:00\nHTTP: 200\n\nBolsa de trabajo del Instituto Tecnológico de Tepic\nInicio\n»\nVinculación\n»\nBolsa de trabajo\nBolsa de Trabajo\nSi eres egresado del Instituto Tecnológico de Tepic y no has tenido la oportunidad de encontrar trabajo te presentamos algunas opciones:\nPara mayores informes en la oficina de Residencias Profesionales en el Departamento de Gestión Tecnológica y Vinculación.\nTeléfono: (311)211 94 00 ext. 323. Horario de 13 a 21 hrs.\nAv. Tecnológico # 2595, Col.\nLagos del Country. C.P. 63175\nTepic, Nayarit, México.\nTel: (311) 211 94 00. info@ittepic.edu.mx\nContacto\nDirección postal\nInstituto Tecnológico de Tepic\nAvenida Tecnológico #2595\nColonia Lagos del Country\nTepic, Nayarit. México. C.P. 63175.\nTeléfono\nDesde México:\n311 211 94 00\nDesde el extranjero:\n+52 311 211 94 00"
+          "texto": "Bolsa de trabajo del Instituto Tecnológico de Tepic\nInicio\n»\nVinculación\n»\nBolsa de trabajo\nBolsa de Trabajo\nSi eres egresado del Instituto Tecnológico de Tepic y no has tenido la oportunidad de encontrar trabajo te presentamos algunas opciones:\nPara mayores informes en la oficina de Residencias Profesionales en el Departamento de Gestión Tecnológica y Vinculación.\nTeléfono: (311)211 94 00 ext. 323. Horario de 13 a 21 hrs.\n\nEnlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Vinculación: https://tepic.tecnm.mx/vinculacion"
         },
         {
           "fuente": "https://tepic.tecnm.mx/egresados",
-          "texto": "# Fuente oficial ITT\nURL: https://tepic.tecnm.mx/egresados\nConsulta UTC: 2026-11-28T04:55:48.944507+00:00\nHTTP: 200\n\nInformación para egresados del Instituto Tecnológico de Tepic\nInicio\n»\nEgresados\nInformación para egresados\nTrámites\nProcedimientos para egresados\nRecepción profesional\nTítulo y cédula profesional\nTítulos\nListado de títulos por entregar\nAbril de 2019\nMarzo de 2019\nBolsa de trabajo\nOportunidades para trabajar\nBolsa de trabajo del IT Tepic\nBolsa de trabajo del\nTecNM\nAv. Tecnológico # 2595, Col.\nLagos del Country. C.P. 63175\nTepic, Nayarit, México.\nTel: (311) 211 94 00. info@ittepic.edu.mx\nContacto\nDirección postal\nInstituto Tecnológico de Tepic\nAvenida Tecnológico #2595\nColonia Lagos del Country\nTepic, Nayarit. México. C.P. 63175.\nTeléfono\nDesde México:\n311 211 94 00\nDesde el extranjero:\n+52 311 211 94 00"
+          "texto": "Información para egresados del Instituto Tecnológico de Tepic\nInicio\n»\nEgresados\nInformación para egresados\nTrámites\nProcedimientos para egresados\nRecepción profesional\nTítulo y cédula profesional\nTítulos\nListado de títulos por entregar\nAbril de 2019\nMarzo de 2019\nBolsa de trabajo\nOportunidades para trabajar\nBolsa de trabajo del IT Tepic\nBolsa de trabajo del\nTecNM\n\nEnlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Bolsa de trabajo del IT Tepic: https://tepic.tecnm.mx/vinculacion/bolsaTrabajo"
         }
       ]
     },
     {
       "perfil": "Egresados",
       "pregunta": "¿Qué información hay sobre seguimiento de egresados del ITT?",
-      "segundos": 0.036,
+      "segundos": 0.056,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-19/PROC/V0/ITT-L-VI-19-PR-01.pdf",
+          "texto": "Página 1\n \n \n1. OBJETIVO \nEstablecer el proceso para realizar el seguimiento sistemático de los egresados del Instituto Tecnológico de \nTepic, con el fin de evaluar la pertinencia y calidad de los programas educativos, la inserción laboral y el \ndesempeño profesional de los egresado, mediante la recopilación, análisis y difusión de información que \npermita la mejor continua de los procesos académicos y de vinculación \n2. ALCANCE \nEl presente procedimiento inicia con la planeación del programa de seguimiento de egresados y concluye con la \nintegración y envío del informe final de resultados a las autoridades institucionales y a la instancia \ncorrespondiente del TecNM \nIncluye la integración y actualización del directorio de egresados, la aplicación de encuestas a egresados y \nempleadores, el análisis e interpretación de resultados y la elaboración del informe final. \nAplica al Departamento de Gestión Tecnológica y Vinculación, Departamentos Académicos, Comité de \nSeguimiento de Egresados, egresados y empleadores. \nEste procedimiento recibe entradas de Servicios Escolares, Departamentos Académicos y Lineamientos de \nSeguimiento de Egresados del TecNM, y entrega salidas a Autoridades del Instituto Tecnológico de Tepic, \nDepartamentos Académicos y Dirección de Vinculación del TecNM, conforme al mapa de procesos del SGC \nvigente. \n3. REFERENCIA \nNota guía: Liste aquí los documentos que usa para trabajar este procedimiento (normas, lineamientos y \nprocedimientos del SGC). \n1- Manual del Sistema de Gestión de la Calidad \n2- Manual de Organización del Instituto Tecnológico \n3- Lineamientos Académico‑Administrativos del TecNM. \n4- Lineamientos de Seguimiento de Egresados del TecNM \n4. RESPONSABILIDADES \n4.1 Matriz de responsabilidades \nResponsable Actividad Evidencia / registro Competencia / referencia \nDepartamento de Gestión \nTecnológica y Vinculación \nCoordinar el programa de seguimiento de \negresados y consolidar resultados \nPlan de trabajo, \ninforme final \n2/1.1.2.0.0 \n3/CAP.21 \n4/7-VI.3.5 \n \nELABORÓ \nIng. Moisés Garcés Martínez \nJefe del Depto. de Gestión Tecnológica y \nVinculación \nFirma: \n____________________________ \nFecha: 10-marzo-2026 \nREVISÓ \nM.C. Israel Arjona Vizcaino \nSubdirección de Planeación y \nVinculación \nFirma: \n____________________________ \nFecha: 10-marzo-2026 \nAUTORIZÓ \nM.A. Manuel Ángel Uribe Vázquez \nDirector \nFirma:  \n \n____________________________ \nFecha: 10-marzo-2026 \n \n \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 1 de 5 \n\n\nPágina 2\n \n \nResponsable Actividad Evidencia / registro Competencia / referencia \nComité de Seguimiento de \nEgresados \nPlanear, organizar y supervisar la aplicación \ndel seguimiento \n \nActa de reunión, \nplan de trabajo \n3/CAP21 \n4/1-2 y VI3.6 \nDepartamento Académicos Integrar directorio, aplicar encuestas y analizar resultados por carre \nDirectorio \nactualizado, \nresultados por \ncarrera \n3/CAP18 Y 21 \n4/3,4,6y VI.3.6 \n \n \nEgresados Proporcionar información mediante encuestas Cuestionarios requisitados 4/VI.4 \nEmpleadores Proporcionar información sobre desempeño de egresados Cuestionarios de empleadores 4/VI.5 \n5. DESARROLLO DEL PROCEDIMIENTO \n5.1 Actividades (secuencia e interacción) \n5.1.1 Actividad Planeación del programa de Seguimiento de Egresados \nResponsable Departamento de Gestión Tecnológica y Vinculación  \nEntrada Lineamiento de Seguimiento de Egresados, Información institucional  \nAcción Convocar al Comité de Seguimiento de Egresados y elaborar el plan de trabajo  \nComunicación (a quién/medio) Comité de Seguimiento de Egresados/ \nSalida: Registro / evidencia Plan de trabajo del programa de seguimiento \n5.1.2 Actividad Integración y actualización del directorio de egresados \nResponsable Departamentos Académicos  \nEntrada Base de datos de egresados, información del Departamento de Servicios Escolares \nAcción Integrar y/o actualizar el directorio de egresados por carrera \nComunicación (a quién/medio) Comité de seguimiento / medios internos \nSalida: Registro / evidencia Directorio de egresados actualizado  \n5.1.3 Actividad Aplicación de encuestas a egresados y empleadores \nResponsable Departamentos Académicos \nEntrada Directorio de egresados, cuestionarios oficiales \nAcción Aplicar encuestas conforme a la muestra definida \nComunicación (a quién/medio) Egresados y empleadores / medios electrónicos o presenciales  \nSalida: Registro / evidencia Encuestas requisitadas  \n5.1.4 Actividad Análisis e interpretación de resultados \nResponsable Departamentos Académicos \nEntrada Encuestas requisitadas \nAcción Analizar en interpretar la información y elaborar resultados por carrera \nComunicación (a quién/medio) Gestión Tecnológica y Vinculación / entrega de resultados \nSalida: Registro / evidencia Resultados del seguimiento por carrera \n5.1.5 Actividad Integración y difusión del informe final \nResponsable Departamento de Gestión Tecnológica y Vinculación \nEntrada Resultados por carrera \nAcción Integrar el informe final y enviarlo a las autoridades institucionales y al TecNM \nComunicación (a quién/medio) Autoridades del ITTepic y TecNM / informe oficial \nSalida: Registro / evidencia Informe final de Seguimiento de Egresados \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 2 de 5 \n\n\nPágina 3\n \n \n6. RIESGOS Y OPORTUNIDADES \nID \nMatriz de \nriesgos \nActividad  Riesgo u oportunidad Acción / tratamiento Impacto \nR-01 \n5.1.2 Integración y \nactualización del \ndirectorio de egresados \n Directorio de egresados \ndesactualizado \nActualización Periódica de base \nde datos  Alto \nR-02 \n5.1.3 Aplicación de \nencuestas a egresados y \nempleadores \n Baja participación de \negresados \n Uso de medios digitales y \nrecordatorios Medio \nO-01 5.1.4 Análisis e interpretación de datos Mejora en la toma de decisiones académicas Uso sistemático de resultados Alto \n7. INDICADORES \nIndicador Fórmula Meta Frecuencia Responsable Fuente de datos / registro \nCobertura del \nseguimiento \n(Egresados \nencuestados/Eg\nresados \nprogramados) \n*100 \n>=70% Anual \nDepartamento de \nGestión \nTecnológica y \nVinculación \nDirectorio y \nencuestas \nInserción laboral \n(Egresados \nempleados / \nEgresados \nencuestados)*1\n00 \n>=60% Anual \nDepartamento de \nGestión \nTecnológica y \nVinculación \nEncuestas \nSatisfacción del \negresado \nPromedio de \nevaluación >=7 Anual \nDepartamento de \nGestión \nTecnológica y \nVinculación \nEncuestas \nAcción ante desviación (sugerida): si el indicador no cumple la meta, definir causa, acción y responsable; \ngestionar el cambio mediante 10 (Control de cambios) y, si corresponde, iniciar Acción Correctiva. \n8. CONTROL DE SALIDAS NO CONFORMES \nCriterio de aceptación (qué debe \ncumplir) \nPunto de verificación \n(actividad o etapa del \nproceso) \nAcción a realizar y disposición si \nno cumple \nRegistro o \nevidencia \ngenerada \nEl plan de trabajo de \nseguimiento de egresados \ndebe estar autorizado y \ncontener cronograma, muestra \ny responsables \n5.1.1 Planeación del \nprograma \nCorregir el plan, completar \ninformación faltante y no \niniciar la aplicación de \nencuestas hasta su \nautorización \nPlan de trabajo \ncorregido y \nautorizado; \nActas del \nComité de \nSeguimiento.  \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 3 de 5 \n\n\nPágina 4\n \n \nCriterio de aceptación (qué debe \ncumplir) \nPunto de verificación \n(actividad o etapa del \nproceso) \nAcción a realizar y disposición si \nno cumple \nRegistro o \nevidencia \ngenerada \nEl directorio de egresados \ndebe estar actualizado y \ncontener datos de contacto \nmínimo \n5.1.2 Integración del \ndirectorio \nSolicitar actualización a \nDepartamentos Académicos; \nSuspender aplicación de \nencuestas hasta contar con \ninformación suficiente \nDirectorio \nactualizado \nregistro de \nsolicitud de \nactualización \nLas encuestas a egresados y \nempleadores deben estar \ncompletamente requisitadas \n5.1.3 Aplicación de \nencuestas \nRechazar encuestas \nincompletas, solicitar \ncorrección o reemplazar la \nmuestra conforme al \nlineamiento \nEncuestas \nválidas; registro \nde encuestas \nrechazadas \n(folio/fecha/mot\nivo)  \nLa tasa de respuesta mínima \nestablecida en el plan de \ntrabajo \n5.1.3 Aplicación de \nencuestas \nImplementar acciones de \nrefuerzo (recordatorios, \nnuevos medios); documentar \ndesviación si no se alcanza. \nReporte de \nseguimiento de \naplicación; \nbitácora de \nacciones \nLos resultados por carrera \ndeben incluir análisis, \ninterpretación \n5.1.4 Análisis e \ninterpretación \nDevolver resultados \nincompletos al Departamento \nAcadémico para corrección \nantes de su integración. \nResultados \ncorregidos por \ncarrera; \nevidencia \nrevisión \nEl informe final de \nSeguimiento de Egresados \n5.1.5 Integración del \ninforme final \nCorregir el informe, no \ndifundir ni enviar al TecNM \nhasta cumplir requisitos \nInforme final \nvalidado; Lista \nde verificación \nde revisión. \nEl envío del informe final debe \nrealizarse en tiempo 5.1.5 Cierre del proceso \nNotificar retraso a la \ndirección; documentar causas \ny definir acción de mejora \nAcuse de envío; \nreporte de \ndesviación  \nSi el mismo problema se repite o es grave, se debe levantar conforme al procedimiento de Acción Correctiva. \n9. CONTROL DE LA INFORMACIÓN DOCUMENTADA \nDocumento/Registro Código (si aplica) Responsable de resguardo Medio (físico/digital) Tiempo de retención  Disposición final \nPlan de trabajo del \nSeguimiento de Egresados  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital 2 años Eliminación controlada \nActas de Comité de \nSeguimiento de Egresados  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital 2 años Eliminación controlada \nDirectorio de Egresados \nActualizado  Departamento de Gestión Digital Permanente  Conservación \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 4 de 5 \n\n\nPágina 5\n \n \nDocumento/Registro Código (si aplica) Responsable de resguardo Medio (físico/digital) Tiempo de retención  Disposición final \nTecnológica y \nVinculación \nCuestionarios aplicados a \negresados  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital 2 años Eliminación controlada \nCuestionarios aplicados a \nempleadores  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital 2 años Eliminación controlada \nResultados del \nseguimiento por carrera  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital 3 años Conservación histórica \nInforme final de \nSeguimiento de Egresados  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital Permanente Conservación \nRegistros de salidas no \nconformes del proceso  \nDepartamento \nde Gestión \nTecnológica y \nVinculación \nDigital 3 años Eliminación controlada \nRegistros de acciones \ncorrectivas (cuando \naplique) \n Responsable del SGC Digital 5 años Eliminación controlada \n10. CONTROL DE CAMBIOS \nNota guía: Registre y autorice cambios y versiones. \nRevisión Fecha Descripción del cambio Autoriza \n0 10-marzo-2026 Emisión inicial del procesamiento M.A. Manuel Ángel Uribe Vázquez \n \n \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 5 de 5"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf",
-          "texto": "# ITT-L-VI-20-RG-03 - ASIGNACIÓN DE ASESOR INTERNO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:12.426865+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-19/PROC/V0/ITT-L-VI-19-PR-01.pdf",
+          "texto": "Salida: Registro / evidencia Informe final de Seguimiento de Egresados \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 2 de 5"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-02.pdf",
-          "texto": "# ITT-L-VI-20-RG-02 - REPORTE PRELIMINAR DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-02.pdf\nConsulta UTC: 2026-11-28T05:03:13.274796+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-19/PROC/V0/ITT-L-VI-19-PR-01.pdf",
+          "texto": "Procedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 4 de 5"
         },
         {
-          "fuente": "https://tepic.tecnm.mx/tecnologico/sgc/AC",
-          "texto": "ITT-T-AC-33-RG-01 - REGISTRO DE PARTICIPANTES DE ACTIVIDADES DEPORTIVAS\n(\n)\n(Editable)\n(\n)\nITT-T-AC-33-RG-02 - INFORME DE ACTIVIDADES DEPORTIVAS\n(\n)\n(Editable)\n(\n)\nACTIVIDADES CULTURALES\nProcedimientos\nITT-T-AC-36-PR-01 - ACTIVIDADES CULTURALES\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-T-AC-36-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nRegistros\nITT-T-AC-36-RG-01 - REGISTRO DE PARTICIPANTES DE ACTIVIDADES ARTÍSTICAS, CÍVICAS Y CULTURALES\n(\n)\n(Editable)\n(\n)\nITT-T-AC-36-RG-02 - INFORME DE ACTIVIDADES ARTÍSTICAS, CÍVICAS Y CULTURALES\n(\n)\n(Editable)\n(\n)\nAv. Tecnológico # 2595, Col.\nLagos del Country. C.P. 63175\nTepic, Nayarit, México.\nTel: (311) 211 94 00. info@ittepic.edu.mx\nContacto\nDirección postal\nInstituto Tecnológico de Tepic\nAvenida Tecnológico #2595\nColonia Lagos del Country\nTepic, Nayarit. México. C.P. 63175.\nTeléfono\nDesde México:\n311 211 94 00\nDesde el extranjero:\n+52 311 211 94 00"
+          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-19/PROC/V0/ITT-L-VI-19-PR-01.pdf",
+          "texto": "información faltante y no \niniciar la aplicación de \nencuestas hasta su \nautorización \nPlan de trabajo \ncorregido y \nautorizado; \nActas del \nComité de \nSeguimiento.  \nToda copia en PAPEL es un Documento No Controlado a excepción del original. \n \nProcedimiento de Seguimiento de Egresados \nCódigo: ITT-L-VI-19-PR-01 \nReferencia a la Norma ISO 9001:2015: \n4.4, 6.1, 7.4, 7.5, 8.1, 9.1, 10.3 \nFecha de revisión:  \n10-marzo-2026 \nRevisión: 0 \nPágina: 3 de 5"
         }
       ]
     },
     {
       "perfil": "Docentes / Personal",
       "pregunta": "¿Dónde consulto el calendario escolar del ITT?",
-      "segundos": 0.034,
+      "segundos": 0.035,
       "fragmentos": [
         {
           "fuente": "https://tepic.tecnm.mx/aviso/2026/327",
-          "texto": "# Fuente oficial ITT\nURL: https://tepic.tecnm.mx/aviso/2026/327\nConsulta UTC: 2026-11-28T04:55:53.554603+00:00\nHTTP: 200\n\nInicio\n»\nAvisos\n»\n2026\n»\n327\nAviso No. 327\nCALENDARIO ESCOLAR PERÍODO: AGOSTO - DICIEMBRE 2026\n18 de agosto de 2026 - 18 de enero de 2027\nITTEPIC-AC-PO-002-01_CALENDARIO_ESCOLAR_AGOSTO_DICIEMBRE_2026.pdf\n1 / 1\n100%\nCargando documento...\nAv. Tecnológico # 2595, Col.\nLagos del Country. C.P. 63175\nTepic, Nayarit, México.\nTel: (311) 211 94 00. info@ittepic.edu.mx\nContacto\nDirección postal\nInstituto Tecnológico de Tepic\nAvenida Tecnológico #2595\nColonia Lagos del Country\nTepic, Nayarit. México. C.P. 63175.\nTeléfono\nDesde México:\n311 211 94 00\nDesde el extranjero:\n+52 311 211 94 00"
+          "texto": "Inicio\n»\nAvisos\n»\n2026\n»\n327\nAviso No. 327\nCALENDARIO ESCOLAR PERÍODO: AGOSTO - DICIEMBRE 2026\n18 de agosto de 2026 - 18 de enero de 2027\nITTEPIC-AC-PO-002-01_CALENDARIO_ESCOLAR_AGOSTO_DICIEMBRE_2026.pdf\n1 / 1\n100%\nCargando documento..."
         },
         {
-          "fuente": "https://tepic.tecnm.mx/estudiantes",
-          "texto": "# Fuente oficial ITT\nURL: https://tepic.tecnm.mx/estudiantes\nConsulta UTC: 2026-11-28T04:55:49.894943+00:00\nHTTP: 200"
+          "fuente": "https://tepic.tecnm.mx/aviso/2026/327",
+          "texto": "Inicio\n»\nAvisos\n»\n2026\n»\n327\nAviso No. 327\nCALENDARIO ESCOLAR PERÍODO: AGOSTO - DICIEMBRE 2026\n18 de agosto de 2026 - 18 de enero de 2027\nITTEPIC-AC-PO-002-01_CALENDARIO_ESCOLAR_AGOSTO_DICIEMBRE_2026.pdf\n1 / 1\n100%\nCargando documento...\n\nEnlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Avisos: https://tepic.tecnm.mx/aviso/\n- 2026: https://tepic.tecnm.mx/aviso/2026/"
         },
         {
           "fuente": "https://tepic.tecnm.mx/tecnologico/calendario/",
-          "texto": "# Fuente oficial ITT\nURL: https://tepic.tecnm.mx/tecnologico/calendario/\nConsulta UTC: 2026-11-28T04:55:53.106087+00:00\nHTTP: 200"
+          "texto": "Calendario 2026-2027 del Instituto Tecnológico de Tepic\nInicio\n»\nAcerca de\n»\nCalendario\nCalendario escolar\n<<\n2026-2027\nAgosto 2026\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\nSeptiembre 2026\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\nOctubre 2026\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\nNoviembre 2026\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\nDiciembre 2026\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\nEnero 2027\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\nFebrero 2027\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\nMarzo 2027\nD\nL\nM\nX\nJ\nV\nS\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/TPC/normativos/2016/Manual-de-Lineamientos-TecNM.pdf",
-          "texto": "Página 68\n \n \n \n \n \nMANUAL DE LINEAMIENTOS ACADÉMICO-ADMINISTRATIVOS DEL TECNM  49 \n \n \n \n \n9.4.5.4 El Departamento de Servicios Escolares o su equivalente en los Institutos \nTecnológicos Descentralizados determina el semestre de ubicación del \nestudiante, tomando en cuenta el número de créditos equiparados entre la \ncarga promedio semestral, asignando número de control. \n \n9.5 DISPOSICIONES GENERALES \nLas situaciones no previstas en el presente Lineamiento serán analizadas por \nel Comité Académico del Instituto y presentadas como recomendaciones al (a la) \nDirector(a) del Instituto para su dictamen."
+          "fuente": "https://tepic.tecnm.mx/tecnologico/calendario/",
+          "texto": "Enlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- <<: https://tepic.tecnm.mx/tecnologico/calendario/2025-2026"
         }
       ]
     },
     {
       "perfil": "Docentes / Personal",
       "pregunta": "¿Dónde está la normatividad del ITT?",
-      "segundos": 0.032,
+      "segundos": 0.055,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf",
-          "texto": "# ITT-L-VI-20-RG-03 - ASIGNACIÓN DE ASESOR INTERNO DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-03.pdf\nConsulta UTC: 2026-11-28T05:03:12.426865+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/personal/docsNormativos",
+          "texto": "Documentos normativos para el personal\nInicio\n»\nPersonal\n»\nDocumentos normativos\nDocumentos Normativos\nInformes financieros\n2007\nAcademias\n(113 KB\n)\nAcreditación de Asignatura\n(202 KB\n)\nCambio de carrrera\n(88 KB\n)\nComité Académico\n(143 KB\n)\nConvalidación de Estudios\n(74 KB\n)\nCursos de Verano\n(91 KB\n)\nEquivalencias de Estudios\n(103 KB\n)\nEspecialidades\n(95 KB\n)\nLengua Extranjera\n(172 KB\n)\nMovilidad Estudiantil\n(128 KB\n)\nResidencia Profesional\n(372 KB\n)\nSalida Lateral\n(57 KB\n)\nTitulación\n(175 KB\n)\nTránsito Estudiantil\n(64 KB\n)\nTutoría\n(135 KB\n)\nEducación a Distancia\n(175 KB\n)\nManual Normativo Académico-Administrativo\n(130 KB\n)\nProcedimiento de Resolución de Revalidación de Estudios 2006\n(72 KB\n)\n2010\nLineamiento para la Integración y Operación de las Academias\n(56 KB\n)\nLineamiento para la Evaluacion y Acreditacion de Asignaturas\n(88 KB\n)\nLineamiento para la Operación del Comité Académico\n(66 KB\n)\nLineamiento para la Convalidación de Estudios\n(85 KB\n)\nLineamiento para la Operación de Cursos de Verano\n(59 KB\n)\nLineamiento para la Resolución de Equivalencia de Estudios\n(464 KB\n)\nLineamiento para la Integración de Especialidades\n(306 KB\n)\nLineamiento de Educación a Distancia\n(122 KB\n)\nLineamiento para la Movilidad Estudiantil\n(348 KB\n)\nLineamiento para la Operación y Acreditación de la Residencia Profesional\n(255 KB\n)\nLineamiento para la Salida Lateral\n(360 KB\n)\nLineamiento para la Operación y Acreditación del Servicio Social\n(175 KB\n)\nLineamiento para el Traslado Estudiantil\n(115 KB\n)\nLineamiento para la Operación del Programa de Tutoría\n(134 KB\n)\nLineamiento para Acreditación de Actividades Complementarias\n(213 KB\n)\nLineamiento para la Titulacion Integral\n(61 KB\n)\n2016\nManual de Lineamientos del TecNM\n(2 MB\n)"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-04.pdf",
-          "texto": "# ITT-L-VI-20-RG-04 - DICTAMEN DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-04.pdf\nConsulta UTC: 2026-11-28T05:03:12.598715+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/personal/docsNormativos#2010",
+          "texto": "- Titulación: https://st03.tepic.tecnm.mx/TPC/normativos/2007/13-TITULACION.pdf\n- Tránsito Estudiantil: https://st03.tepic.tecnm.mx/TPC/normativos/2007/14-TRANSITO-ESTUDIANTIL.pdf\n- Tutoría: https://st03.tepic.tecnm.mx/TPC/normativos/2007/15-TUTORIA.pdf\n- Educación a Distancia: https://st03.tepic.tecnm.mx/TPC/normativos/2007/16-EDUCACION-A-DISTANCIA.pdf\n- Manual Normativo Académico-Administrativo: https://st03.tepic.tecnm.mx/TPC/normativos/2007/17-Manual-Normativo-Academico-Administrativo.pdf\n- Procedimiento de Resolución de Revalidación de Estudios 2006: https://st03.tepic.tecnm.mx/TPC/normativos/2007/18-Procedimiento-Resolucion-Revalidacion-Estudios-2006.pdf\n- Lineamiento para la Integración y Operación de las Academias: https://st03.tepic.tecnm.mx/TPC/normativos/2010/Lineamiento-para-la-Integracin-y-Operacin-de-Academias.pdf"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf",
-          "texto": "# ITT-L-VI-20-RG-06 - REGISTRO DE ASESORÍA DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-06.pdf\nConsulta UTC: 2026-11-28T05:03:16.610261+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/personal/docsNormativos",
+          "texto": "- Titulación: https://st03.tepic.tecnm.mx/TPC/normativos/2007/13-TITULACION.pdf\n- Tránsito Estudiantil: https://st03.tepic.tecnm.mx/TPC/normativos/2007/14-TRANSITO-ESTUDIANTIL.pdf\n- Tutoría: https://st03.tepic.tecnm.mx/TPC/normativos/2007/15-TUTORIA.pdf\n- Educación a Distancia: https://st03.tepic.tecnm.mx/TPC/normativos/2007/16-EDUCACION-A-DISTANCIA.pdf\n- Manual Normativo Académico-Administrativo: https://st03.tepic.tecnm.mx/TPC/normativos/2007/17-Manual-Normativo-Academico-Administrativo.pdf\n- Procedimiento de Resolución de Revalidación de Estudios 2006: https://st03.tepic.tecnm.mx/TPC/normativos/2007/18-Procedimiento-Resolucion-Revalidacion-Estudios-2006.pdf\n- Lineamiento para la Integración y Operación de las Academias: https://st03.tepic.tecnm.mx/TPC/normativos/2010/Lineamiento-para-la-Integracin-y-Operacin-de-Academias.pdf"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf",
-          "texto": "# ITT-L-VI-20-RG-01 - SOLICITUD DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.777977+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/personal",
+          "texto": "Información para el personal del Instituto Tecnológico de Tepic\nInicio\n»\nPersonal\nInformación para personal\nSitios de interés\nNEXO\nGestión del Curso\nAcceso a correo institucional\nSGC\nBiblioteca Electrónica\nPersonal administrativo\nSDPC\nPersonal docente\nPRODEP\nEVE\nNormativa Académica\n2007\n2010\n2016\nReglamentos\nReglamento\nInterior de Trabajo Personal Docente.\nReglamento de las Condiciones Grales. de Trabajo del Personal SEP\nReglamento Interior de Trabajo del Personal No Docente\nCódigos\nCódigo de ética\nCódigo del conducta del TecNM\nOtros documentos\nCertificados\nCertificado de IQNET\nCertificado de ISO 9001\nOtros\nManual de promoción docente 2020"
         }
       ]
     },
     {
       "perfil": "Docentes / Personal",
       "pregunta": "¿Qué servicios académicos digitales ofrece el ITT?",
-      "segundos": 0.036,
+      "segundos": 0.034,
       "fragmentos": [
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/RGTS/V0/ITT-L-VI-18-RG-01.pdf",
-          "texto": "# ITT-L-VI-18-RG-01 - PROGRAMA SEMESTRAL DE TRABAJO DE SERVICIO SOCIAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-18/RGTS/V0/ITT-L-VI-18-RG-01.pdf\nConsulta UTC: 2026-11-28T05:03:01.812367+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
-        },
-        {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf",
-          "texto": "# ITT-L-VI-20-PR-01 - RESIDENCIAS PROFESIONALES\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/PROC/V0/ITT-L-VI-20-PR-01.pdf\nConsulta UTC: 2026-11-28T05:03:13.468569+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/personal",
+          "texto": "Información para el personal del Instituto Tecnológico de Tepic\nInicio\n»\nPersonal\nInformación para personal\nSitios de interés\nNEXO\nGestión del Curso\nAcceso a correo institucional\nSGC\nBiblioteca Electrónica\nPersonal administrativo\nSDPC\nPersonal docente\nPRODEP\nEVE\nNormativa Académica\n2007\n2010\n2016\nReglamentos\nReglamento\nInterior de Trabajo Personal Docente.\nReglamento de las Condiciones Grales. de Trabajo del Personal SEP\nReglamento Interior de Trabajo del Personal No Docente\nCódigos\nCódigo de ética\nCódigo del conducta del TecNM\nOtros documentos\nCertificados\nCertificado de IQNET\nCertificado de ISO 9001\nOtros\nManual de promoción docente 2020"
         },
         {
           "fuente": "https://tepic.tecnm.mx/tecnologico/sgc/AC",
           "texto": "Inicio\n»\nAcerca de\n»\nSistema de Gestión de Calidad\n»\nProceso Académico\nProceso Académico\nINSCRIPCIÓN DEL ESTUDIANTE\nProcedimientos\nITT-L-AC-07-PR-01 - INSCRIPCIÓN DEL ESTUDIANTE\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-L-AC-07-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nRegistros\nITT-L-AC-07-RG-01 - CARTA DE ACEPTACIÓN\n(\n)\n(Editable)\n(\n)\nITT-L-AC-07-RG-02 - SOLICITUD DE INSCRIPCIÓN\n(\n)\n(Editable)\n(\n)\nITT-L-AC-07-RG-03 - CONTRATO CON EL ALUMNO\n(\n)\n(Editable)\n(\n)\nITT-L-AC-07-RG-04 - LIBRO DE REGISTRO DE NÚMEROS DE CONTROL\n(\n)\n(Editable)\n(\n)\nINGRESO DE ESTUDIANTES DE POSGRADO\nProcedimientos\nITT-P-AC-08-PR-01 - INGRESO DE ESTUDIANTES DE POSGRADO\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-P-AC-08-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nRegistros\nITT-P-AC-08-RG-01 - SOLICITUD DE ADMISIÓN PARA ASPIRANTES NACIONALES\n(\n)\n(Editable)\n(\n)\nITT-P-AC-08-RG-02 - SOLICITUD DE ADMISIÓN PARA ASPIRANTES EXTRANJEROS\n(\n)\n(Editable)\n(\n)\nREINSCRIPCION DEL ESTUDIANTE\nProcedimientos"
         },
         {
-          "fuente": "https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-08.pdf",
-          "texto": "# ITT-L-VI-20-RG-08 - EVALUACIÓN DEL INFORME TÉCNICO FINAL DE RESIDENCIA PROFESIONAL\nURL: https://st03.tepic.tecnm.mx/sgc/SGC_2026/VI/ITT-L-VI-20/RGTS/V0/ITT-L-VI-20-RG-08.pdf\nConsulta UTC: 2026-11-28T05:03:18.496915+00:00\nHTTP: 200\nNota: documento publicado por ITT; comprobar periodo y aplicabilidad."
+          "fuente": "https://tepic.tecnm.mx/tecnologico/sgc/AC",
+          "texto": ")\n(Editable)\n(\n)\nITT-P-AC-08-RG-02 - SOLICITUD DE ADMISIÓN PARA ASPIRANTES EXTRANJEROS\n(\n)\n(Editable)\n(\n)\nREINSCRIPCION DEL ESTUDIANTE\nProcedimientos\nITT-L-AC-09-PR-01 - REINSCRIPCIÓN DEL ESTUDIANTE\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-L-AC-09-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nSEGUIMIENTO ACADÉMICO ESTUDIANTES DE MAESTRÍA\nProcedimientos\nITT-P-AC-10-PR-01 - SEGUIMIENTO ACADÉMICO A ESTUDIANTES DE MAESTRÍA\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-P-AC-10-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)\nRegistros\nITT-P-AC-10-RG-01 - ASIGNACIÓN DE CALIFICACIONES DE COMITÉ TUTORIAL DE PROTOCOLO DEL TEMA DE TESIS\n(\n)\n(Editable)\n(\n)\nITT-P-AC-10-RG-02 - ASIGNACIÓN DE CALIFICACIONES DE COMITÉ TUTORIAL DE AVANCE O CULMINACIÓN DEL TEMA DE TESIS\n(\n)\n(Editable)\n(\n)\nSEGUIMIENTO ACADÉMICO A ESTUDIANTES DE DOCTORADO\nProcedimientos\nITT-P-AC-11-PR-01 - SEGUIMIENTO ACADÉMICO A ESTUDIANTES DE DOCTORADO\n(\n)\n(Editable)\n(\n)\nAnexos\nITT-P-AC-11-AN-01 - MATRIZ DE ANÁLISIS DE RIESGO\n(\n)\n(Editable)\n(\n)"
+        },
+        {
+          "fuente": "https://tepic.tecnm.mx/personal",
+          "texto": "Enlaces institucionales publicados:\n- IT Tepic: https://tepic.tecnm.mx/\n- Acerca de: https://tepic.tecnm.mx/tecnologico\n- Oferta educativa: https://tepic.tecnm.mx/ofertaeducativa\n- Investigación: https://tepic.tecnm.mx/investigacion\n- Vinculación: https://tepic.tecnm.mx/vinculacion\n- Aspirantes: https://tepic.tecnm.mx/aspirantes\n- Estudiantes: https://tepic.tecnm.mx/estudiantes\n- Egresados: https://tepic.tecnm.mx/egresados\n- Personal: https://tepic.tecnm.mx/personal\n- Inicio: https://tepic.tecnm.mx/\n- SGC: https://tepic.tecnm.mx/tecnologico/sgc\n- Biblioteca Electrónica: https://tepic.tecnm.mx/biblioteca\n- PRODEP: https://tepic.tecnm.mx/personal/prodep/\n- 2007: https://tepic.tecnm.mx/personal/docsNormativos\n- 2010: https://tepic.tecnm.mx/personal/docsNormativos#2010\n- 2016: https://st03.tepic.tecnm.mx/TPC/normativos/2016/Manual-de-Lineamientos-TecNM.pdf\n                                    Interior de Trabajo Personal Docente.: https://st03.tepic.tecnm.mx/docs/REGLAMENTO_DOCENTE.pdf"
         }
       ]
     }
   ],
-  "alcance": "Valida recuperación real y procedencia, NO exactitud factual ni generación."
+  "backend": "lmstudio",
+  "alcance": "Valida recuperación real, procedencia y fuente primaria esperada; no exactitud factual ni generación."
 }

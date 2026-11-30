@@ -1,7 +1,7 @@
 {
-  "fecha_utc": "2026-11-29T18:21:16.611634+00:00",
-  "unitarias": "6/6 pruebas unitarias aprobadas; incluye cargador sin red y servidor desconectado.",
-  "interfaz": "Arranque real Gradio en 127.0.0.1:7861; /config HTTP 200; dos pestañas verificadas; rechazo y diagnóstico sin LM Studio comprobados.",
-  "indice": "Embeddings descargados y verificados; ChromaDB reabierto sin Internet: 1387 fragmentos, 12/12 consultas con k=4 y fuentes oficiales. No valida generación ni pertinencia factual.",
-  "recuperacion_fecha_utc": "2026-11-29T18:24:00.196967+00:00"
+  "fecha_utc": "2026-11-30T17:29:37.151203+00:00",
+  "unitarias": "14/14 pruebas unitarias aprobadas.",
+  "interfaz": "Gradio: /config HTTP 200 y dos pestañas verificadas en puerto 7861; chat y comparativa con Qwen en puerto 7860 comprobados en navegador. Tres capturas reales: chat con fuentes, comparación y rechazo. Manejo de desconexión verificado.",
+  "indice": "Chroma con lmstudio: 1269 fragmentos y 12/12 consultas con fuente principal esperada; hasta 4 fragmentos por consulta. No valida generación ni factualidad.",
+  "recuperacion_fecha_utc": "2026-11-30T17:29:28.841835+00:00"
 }

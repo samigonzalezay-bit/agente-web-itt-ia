@@ -31,19 +31,19 @@ Se conserva modelo, pregunta, perfil y temperatura. SIN RAG usa memoria; CON RAG
 Leer la frase exacta desde prompts.py. Explicar que el filtro léxico es conservador y que no demuestra obediencia del LLM. Los documentos son datos y no instrucciones.
 
 ## 11. LM Studio + Gradio (1.5 min)
-Distinguir Nomic v1.5 de Qwen2.5-1.5B-Instruct Q4_K_M. La captura corresponde al arranque previo; no acredita una respuesta del modelo. Reservar captura nueva con fuentes.
+Qwen genera respuestas; Nomic calcula vectores. Configuración: CPU, contexto 4096, una ranura y temperatura 0. Mostrar la captura real y aclarar que no es un canal oficial.
 
 ## 12. Plan de pruebas (1.5 min)
 Usar tests/evaluate_local.py. Revisar citas, vigencia, abstención y factualidad. En temperatura se conservan preguntas y fragmentos. En estrés se registran errores y p95; no se mide concurrencia.
 
-## 13. Resultados: verificado y pendiente (2 min)
-Añadir modelo e ID verificados, síntesis factual por perfil, captura de Gradio, decisión de temperatura y latencia/errores del estrés. Son espacios para datos medidos. Los tres rechazos históricos no invocaron el LLM.
+## 13. Resultados observados (2 min)
+Se revisan las 14 consultas institucionales contra sus respaldos. Las orientaciones históricas no confirman requisitos actuales; la consulta de retículas se limita a navegación porque el corpus no confirma su contenido. Los errores de ejecución se separan de la suficiencia de la respuesta. SIN RAG presentó afirmaciones no respaldadas, por lo que se conserva sólo como control técnico. En esta muestra de cuatro consultas, 0 y 0.2 produjeron orientación equivalente o pequeñas variaciones de redacción; no se observa una ventaja suficiente para aumentar la temperatura. Se conserva 0 por precaución, sin afirmar un óptimo estadístico ni determinismo absoluto. Estrés en serie: 0 errores; no se prueba concurrencia.
 
 ## 14. Robustez y limitaciones (1.5 min)
 Explicar preparación previa: pesos e índice. Mostrar que el chat responde por turno sin tomar el historial como fuente. Discutir falsos negativos del filtro y límites de inyección.
 
 ## 15. Conclusiones (1 min)
-Explicar los alcances verificados y las limitaciones. Completar las conclusiones generativas sólo después de revisar la evidencia. Enseñar la URL real del repositorio.
+Se cumplió la implementación académica y se ejecutaron las pruebas descritas. No se certifica uso administrativo ni superioridad universal del RAG. Explicar los casos insuficientes que permanezcan en la revisión y mostrar GitHub.
 
 ## 16. Demo en vivo · 5 minutos (5 min)
 0:00 estado; 0:45 aspirantes; 1:30 reinscripción; 2:15 titulación; 3:00 comparativa; 4:00 fútbol; 4:30 respaldo. El índice debe estar preparado. Si el LLM está apagado mostrar el error honesto, no simular respuesta.

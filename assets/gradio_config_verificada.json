@@ -2,7 +2,7 @@
   "version": "6.32.0",
   "api_prefix": "/gradio_api",
   "mode": "blocks",
-  "app_id": 8334395926549715271,
+  "app_id": 15029704257016503201,
   "dev_mode": false,
   "vibe_mode": false,
   "analytics_enabled": true,
@@ -15,7 +15,7 @@
         "_undoable": false,
         "likeable": false,
         "streamable": false,
-        "value": "<div class=\"itt-header\"><h1>Asistente Institucional ITT</h1>TecNM · Instituto Tecnológico de Tepic | Proyecto académico · Grupo 5A</div>",
+        "value": "<header class=\"itt-header\"><p class=\"itt-kicker\">TECNOLÓGICO NACIONAL DE MÉXICO · TEPIC</p><h1 class=\"itt-main-title\">Asistente Virtual ITT</h1><p class=\"itt-subtitle\">Orientación institucional con fuentes oficiales · Proyecto académico</p></header>",
         "html_template": "${value}",
         "css_template": "",
         "js_on_load": "element.addEventListener('click', function() { trigger('click') });",
@@ -51,44 +51,19 @@
     },
     {
       "id": 2,
-      "type": "markdown",
+      "type": "row",
       "props": {
-        "value": "Orientación basada en fuentes oficiales. No sustituye a los departamentos responsables. Los respaldos son una captura histórica; verifica la vigencia de cada convocatoria.",
-        "show_label": false,
-        "rtl": false,
-        "latex_delimiters": [
-          {
-            "left": "$$",
-            "right": "$$",
-            "display": true
-          }
-        ],
+        "variant": "default",
         "visible": true,
         "elem_classes": [],
-        "preserved_by_key": [
-          "value"
-        ],
-        "sanitize_html": true,
-        "line_breaks": false,
-        "header_links": false,
-        "container": false,
-        "padding": false,
-        "name": "markdown",
-        "_selectable": false
+        "equal_height": false,
+        "show_progress": false,
+        "preserved_by_key": [],
+        "name": "row"
       },
-      "skip_api": false,
-      "component_class_id": "9aa5a301c6d341cc68e226fdc8583ea90b841ab335e68bd84fc03b295b0f274c",
-      "key": null,
-      "api_info": {
-        "type": "string"
-      },
-      "api_info_as_input": {
-        "type": "string"
-      },
-      "api_info_as_output": {
-        "type": "string"
-      },
-      "example_inputs": "# Hello!"
+      "skip_api": true,
+      "component_class_id": "ba68626fcf5a4738580f18f7288a8b85fcfdfb6d4bd7fbab3b5fdaa2ffac6c83",
+      "key": null
     },
     {
       "id": 3,
@@ -120,6 +95,7 @@
         "label": "Perfil de usuario",
         "show_label": true,
         "container": true,
+        "scale": 1,
         "min_width": 160,
         "visible": true,
         "elem_classes": [],
@@ -164,12 +140,27 @@
     },
     {
       "id": 4,
+      "type": "accordion",
+      "props": {
+        "label": "Estado del servidor",
+        "open": false,
+        "visible": true,
+        "elem_classes": [],
+        "preserved_by_key": [],
+        "name": "accordion"
+      },
+      "skip_api": true,
+      "component_class_id": "89ca908ebb2d582168b609c07bdbdb4cf0f926f463bebfc31332679eeea9572b",
+      "key": null
+    },
+    {
+      "id": 5,
       "type": "textbox",
       "props": {
-        "value": "LM Studio no disponible en http://localhost:1234/v1. Inicia el servidor y carga google/gemma-4-e4b. Detalle: ConnectionError",
+        "value": "LM Studio listo: qwen2.5-1.5b-instruct",
         "type": "text",
         "lines": 1,
-        "label": "Estado de LM Studio",
+        "label": "LM Studio",
         "show_label": true,
         "container": true,
         "min_width": 160,
@@ -203,7 +194,7 @@
       "example_inputs": "Hello!!"
     },
     {
-      "id": 5,
+      "id": 6,
       "type": "button",
       "props": {
         "value": "Verificar servidor",
@@ -224,10 +215,36 @@
       "key": null
     },
     {
-      "id": 6,
+      "id": 7,
+      "type": "form",
+      "props": {
+        "scale": 0,
+        "min_width": 0,
+        "preserved_by_key": [],
+        "name": "form"
+      },
+      "skip_api": true,
+      "component_class_id": "c6193ad4c7722f8b7ebc3fe82146abdf0f5e2dbd77f06dc94dc4a0d0e69306e3",
+      "key": null
+    },
+    {
+      "id": 8,
+      "type": "form",
+      "props": {
+        "scale": 1,
+        "min_width": 160,
+        "preserved_by_key": [],
+        "name": "form"
+      },
+      "skip_api": true,
+      "component_class_id": "c6193ad4c7722f8b7ebc3fe82146abdf0f5e2dbd77f06dc94dc4a0d0e69306e3",
+      "key": null
+    },
+    {
+      "id": 9,
       "type": "tabitem",
       "props": {
-        "label": "Asistente Institucional (Chat)",
+        "label": "Asistente virtual",
         "visible": true,
         "interactive": true,
         "alignment": "left",
@@ -241,83 +258,45 @@
       "key": null
     },
     {
-      "id": 9,
-      "type": "row",
-      "props": {
-        "variant": "default",
-        "visible": true,
-        "elem_classes": [],
-        "equal_height": false,
-        "show_progress": false,
-        "preserved_by_key": [],
-        "name": "row"
-      },
-      "skip_api": true,
-      "component_class_id": "ba68626fcf5a4738580f18f7288a8b85fcfdfb6d4bd7fbab3b5fdaa2ffac6c83",
-      "key": null
-    },
-    {
       "id": 10,
-      "type": "button",
+      "type": "markdown",
       "props": {
-        "value": "¿Dónde consulto la convocatoria de admisión del ITT?",
-        "variant": "secondary",
-        "size": "lg",
-        "link_target": "_self",
+        "value": "**Ejemplos para tu perfil:** ¿Dónde consulto la convocatoria de admisión del ITT? · ¿Qué carreras ofrece el ITT? · ¿Qué requisitos oficiales se publican para aspirantes del ITT?",
+        "show_label": false,
+        "rtl": false,
+        "latex_delimiters": [
+          {
+            "left": "$$",
+            "right": "$$",
+            "display": true
+          }
+        ],
         "visible": true,
-        "interactive": true,
         "elem_classes": [],
         "preserved_by_key": [
           "value"
         ],
-        "name": "button",
+        "sanitize_html": true,
+        "line_breaks": false,
+        "header_links": false,
+        "container": false,
+        "padding": false,
+        "name": "markdown",
         "_selectable": false
       },
-      "skip_api": true,
-      "component_class_id": "d5255cd8573f76d38ef8e0cba7892731916bddc532c7b0a80e3bc4767c154157",
-      "key": null
-    },
-    {
-      "id": 11,
-      "type": "button",
-      "props": {
-        "value": "¿Qué carreras ofrece el ITT?",
-        "variant": "secondary",
-        "size": "lg",
-        "link_target": "_self",
-        "visible": true,
-        "interactive": true,
-        "elem_classes": [],
-        "preserved_by_key": [
-          "value"
-        ],
-        "name": "button",
-        "_selectable": false
+      "skip_api": false,
+      "component_class_id": "9aa5a301c6d341cc68e226fdc8583ea90b841ab335e68bd84fc03b295b0f274c",
+      "key": null,
+      "api_info": {
+        "type": "string"
       },
-      "skip_api": true,
-      "component_class_id": "d5255cd8573f76d38ef8e0cba7892731916bddc532c7b0a80e3bc4767c154157",
-      "key": null
-    },
-    {
-      "id": 12,
-      "type": "button",
-      "props": {
-        "value": "¿Qué requisitos oficiales se publican para aspirantes del ITT?",
-        "variant": "secondary",
-        "size": "lg",
-        "link_target": "_self",
-        "visible": true,
-        "interactive": true,
-        "elem_classes": [],
-        "preserved_by_key": [
-          "value"
-        ],
-        "name": "button",
-        "_selectable": false
+      "api_info_as_input": {
+        "type": "string"
       },
-      "skip_api": true,
-      "component_class_id": "d5255cd8573f76d38ef8e0cba7892731916bddc532c7b0a80e3bc4767c154157",
-      "key": null
+      "api_info_as_output": {
+        "type": "string"
+      },
+      "example_inputs": "# Hello!"
     },
     {
       "id": 14,
@@ -325,7 +304,7 @@
       "props": {
         "default_value": [],
         "storage_key": "_saved_conversations_13",
-        "secret": "o2Naqwa3b0K4zMUF",
+        "secret": "J5ET49ntpQZa3xJK",
         "name": "browserstate",
         "_selectable": false
       },
@@ -351,7 +330,7 @@
       "type": "state",
       "props": {
         "time_to_live": null,
-        "delete_callback": "<function default_delete_callback at 0x000001FA86535800>",
+        "delete_callback": "<function default_delete_callback at 0x0000021EA1687C40>",
         "name": "state",
         "_selectable": false
       },
@@ -364,7 +343,7 @@
       "type": "state",
       "props": {
         "time_to_live": null,
-        "delete_callback": "<function default_delete_callback at 0x000001FA86535800>",
+        "delete_callback": "<function default_delete_callback at 0x0000021EA1687C40>",
         "name": "state",
         "_selectable": false
       },
@@ -377,7 +356,7 @@
       "type": "state",
       "props": {
         "time_to_live": null,
-        "delete_callback": "<function default_delete_callback at 0x000001FA86535800>",
+        "delete_callback": "<function default_delete_callback at 0x0000021EA1687C40>",
         "name": "state",
         "_selectable": false
       },
@@ -403,24 +382,25 @@
       "key": null
     },
     {
-      "id": 7,
+      "id": 11,
       "type": "chatbot",
       "props": {
         "_undoable": true,
         "_retryable": true,
         "likeable": false,
         "value": [],
-        "label": "Conversación institucional",
-        "show_label": true,
+        "label": "Asistente virtual",
+        "show_label": false,
         "container": true,
         "min_width": 160,
         "visible": true,
+        "elem_id": "itt-chat",
         "elem_classes": [],
         "autoscroll": true,
         "preserved_by_key": [
           "value"
         ],
-        "height": 380,
+        "height": 480,
         "resizable": false,
         "latex_delimiters": [
           {
@@ -446,6 +426,7 @@
           "Dislike"
         ],
         "line_breaks": true,
+        "placeholder": "### ¡Hola! Soy el Asistente Virtual ITT\n\nPregúntame sobre admisión, oferta educativa, trámites o servicios del Instituto.",
         "examples": [],
         "allow_file_downloads": true,
         "group_consecutive_messages": true,
@@ -1418,16 +1399,19 @@
       "key": null
     },
     {
-      "id": 8,
+      "id": 12,
       "type": "textbox",
       "props": {
         "type": "text",
         "lines": 1,
+        "max_lines": 4,
+        "placeholder": "Escribe aquí tu pregunta sobre el ITT...",
         "label": "Consulta al ITT",
         "show_label": false,
         "container": true,
         "min_width": 160,
         "visible": true,
+        "elem_id": "itt-composer",
         "autofocus": false,
         "autoscroll": true,
         "elem_classes": [],
@@ -1436,7 +1420,7 @@
         ],
         "rtl": false,
         "buttons": [],
-        "submit_btn": false,
+        "submit_btn": "Enviar",
         "stop_btn": false,
         "name": "textbox",
         "_selectable": false
@@ -1535,7 +1519,7 @@
       "type": "state",
       "props": {
         "time_to_live": null,
-        "delete_callback": "<function default_delete_callback at 0x000001FA86535800>",
+        "delete_callback": "<function default_delete_callback at 0x0000021EA1687C40>",
         "name": "state",
         "_selectable": false
       },
@@ -1548,7 +1532,7 @@
       "type": "state",
       "props": {
         "time_to_live": null,
-        "delete_callback": "<function default_delete_callback at 0x000001FA86535800>",
+        "delete_callback": "<function default_delete_callback at 0x0000021EA1687C40>",
         "name": "state",
         "_selectable": false
       },
@@ -1558,9 +1542,51 @@
     },
     {
       "id": 26,
+      "type": "html",
+      "props": {
+        "_retryable": false,
+        "_undoable": false,
+        "likeable": false,
+        "streamable": false,
+        "value": "<p class=\"itt-note\">Presiona Enter para enviar. Proyecto académico del equipo RSE; no realiza trámites ni sustituye a los departamentos. No introduzcas datos personales. Verifica la vigencia en la fuente institucional.</p>",
+        "html_template": "${value}",
+        "css_template": "",
+        "js_on_load": "element.addEventListener('click', function() { trigger('click') });",
+        "apply_default_css": true,
+        "show_label": false,
+        "visible": true,
+        "elem_classes": [],
+        "preserved_by_key": [
+          "value"
+        ],
+        "container": false,
+        "padding": false,
+        "autoscroll": false,
+        "buttons": [],
+        "props": {},
+        "name": "html",
+        "_selectable": false,
+        "component_class_name": "HTML"
+      },
+      "skip_api": false,
+      "component_class_id": "8c87baa3db728f6bac83c2a80f386ab90ec8c7d27c94c6d42343cc103c42d860",
+      "key": null,
+      "api_info": {
+        "type": "string"
+      },
+      "api_info_as_input": {
+        "type": "string"
+      },
+      "api_info_as_output": {
+        "type": "string"
+      },
+      "example_inputs": "<p>Hello</p>"
+    },
+    {
+      "id": 27,
       "type": "tabitem",
       "props": {
-        "label": "Comparativa Técnica (SIN RAG vs CON RAG)",
+        "label": "Evaluación técnica (RAG)",
         "visible": true,
         "interactive": true,
         "alignment": "left",
@@ -1574,7 +1600,7 @@
       "key": null
     },
     {
-      "id": 27,
+      "id": 28,
       "type": "textbox",
       "props": {
         "type": "text",
@@ -1612,7 +1638,7 @@
       "example_inputs": "Hello!!"
     },
     {
-      "id": 28,
+      "id": 29,
       "type": "button",
       "props": {
         "value": "Comparar",
@@ -1633,7 +1659,7 @@
       "key": null
     },
     {
-      "id": 29,
+      "id": 30,
       "type": "row",
       "props": {
         "variant": "default",
@@ -1649,7 +1675,7 @@
       "key": null
     },
     {
-      "id": 30,
+      "id": 31,
       "type": "textbox",
       "props": {
         "type": "text",
@@ -1687,7 +1713,7 @@
       "example_inputs": "Hello!!"
     },
     {
-      "id": 31,
+      "id": 32,
       "type": "textbox",
       "props": {
         "type": "text",
@@ -1725,7 +1751,7 @@
       "example_inputs": "Hello!!"
     },
     {
-      "id": 32,
+      "id": 33,
       "type": "form",
       "props": {
         "scale": 2,
@@ -1738,7 +1764,7 @@
       "key": null
     },
     {
-      "id": 33,
+      "id": 34,
       "type": "textbox",
       "props": {
         "type": "text",
@@ -1774,19 +1800,6 @@
         "type": "string"
       },
       "example_inputs": "Hello!!"
-    },
-    {
-      "id": 34,
-      "type": "form",
-      "props": {
-        "scale": 0,
-        "min_width": 0,
-        "preserved_by_key": [],
-        "name": "form"
-      },
-      "skip_api": true,
-      "component_class_id": "c6193ad4c7722f8b7ebc3fe82146abdf0f5e2dbd77f06dc94dc4a0d0e69306e3",
-      "key": null
     },
     {
       "id": 35,
@@ -1829,7 +1842,7 @@
       "key": null
     }
   ],
-  "css": ".gradio-container {max-width:1180px!important} h1,h2,h3 {color:#17365d}\nfooter {display:none!important} .itt-header {background:#17365d;color:white;padding:24px;border-radius:12px}\n.itt-header h1 {color:white}",
+  "css": "\n.gradio-container {max-width: 1200px !important; background: #fff !important; color: #142b49 !important;\n  --body-background-fill: #fff; --body-text-color: #142b49; --block-background-fill: #fff;\n  --block-label-text-color: #203b60; --input-background-fill: #fff; --input-text-color: #142b49;}\nfooter {display: none !important;}\n.itt-header {background: #112c50; padding: 22px clamp(18px, 4vw, 38px); border-radius: 18px;}\n.itt-header .itt-main-title {color: #fff !important; font-size: clamp(1.45rem, 3.5vw, 2.25rem); margin: 3px 0 5px;}\n.itt-header .itt-subtitle, .itt-header .itt-kicker {color: #e5eefc !important; margin: 0;}\n.itt-header .itt-kicker {font-size: .78rem; font-weight: 700; letter-spacing: .12em;}\n#itt-chat {height: clamp(320px, 60vh, 760px) !important; border: 1px solid #d6e1ee; border-radius: 18px;\n  background: #f8fbff; color: #142b49;}\n#itt-chat .message, #itt-chat .message p, #itt-chat .placeholder-content {color: #142b49 !important;}\n#itt-chat a {color: #254f83 !important; text-decoration: underline;}\n#itt-composer {border: 2px solid #7188a6 !important; border-radius: 15px; background: #fff !important;}\n#itt-composer:focus-within {border-color: #112c50 !important; box-shadow: 0 0 0 3px #d9e6f7;}\n#itt-composer textarea, #itt-composer input {background: #fff !important; color: #0e253f !important; caret-color: #0e253f;}\n#itt-composer textarea::placeholder {color: #526680 !important; opacity: 1;}\n#itt-composer button {background: #112c50 !important; color: #fff !important; border-radius: 10px; font-weight: 700;}\n#itt-composer button:hover {background: #234a7d !important;}\n#itt-composer button:focus-visible {outline: 2px solid #234a7d; outline-offset: 2px;}\n.itt-note {color: #354d6a !important; font-size: .89rem;}\n",
   "connect_heartbeat": true,
   "js": null,
   "head": null,
@@ -1877,41 +1890,42 @@
             "children": []
           },
           {
-            "id": 2
-          },
-          {
-            "id": 36,
+            "id": 2,
             "children": [
               {
-                "id": 3
+                "id": 8,
+                "children": [
+                  {
+                    "id": 3
+                  }
+                ]
               },
               {
-                "id": 4
+                "id": 4,
+                "children": [
+                  {
+                    "id": 7,
+                    "children": [
+                      {
+                        "id": 5
+                      }
+                    ]
+                  },
+                  {
+                    "id": 6
+                  }
+                ]
               }
             ]
-          },
-          {
-            "id": 5
           },
           {
             "id": 37,
             "children": [
               {
-                "id": 6,
+                "id": 9,
                 "children": [
                   {
-                    "id": 9,
-                    "children": [
-                      {
-                        "id": 10
-                      },
-                      {
-                        "id": 11
-                      },
-                      {
-                        "id": 12
-                      }
-                    ]
+                    "id": 10
                   },
                   {
                     "id": 14
@@ -1929,7 +1943,7 @@
                     "id": 18,
                     "children": [
                       {
-                        "id": 7
+                        "id": 11
                       },
                       {
                         "id": 19,
@@ -1941,7 +1955,7 @@
                                 "id": 21,
                                 "children": [
                                   {
-                                    "id": 8
+                                    "id": 12
                                   }
                                 ]
                               }
@@ -1962,44 +1976,48 @@
                         "id": 25
                       }
                     ]
+                  },
+                  {
+                    "id": 26,
+                    "children": []
                   }
                 ]
               },
               {
-                "id": 26,
+                "id": 27,
                 "children": [
                   {
-                    "id": 34,
+                    "id": 35,
                     "children": [
                       {
-                        "id": 27
+                        "id": 28
                       }
                     ]
                   },
                   {
-                    "id": 28
+                    "id": 29
                   },
                   {
-                    "id": 29,
+                    "id": 30,
                     "children": [
                       {
-                        "id": 32,
+                        "id": 33,
                         "children": [
                           {
-                            "id": 30
+                            "id": 31
                           },
                           {
-                            "id": 31
+                            "id": 32
                           }
                         ]
                       }
                     ]
                   },
                   {
-                    "id": 35,
+                    "id": 36,
                     "children": [
                       {
-                        "id": 33
+                        "id": 34
                       }
                     ]
                   }
@@ -2016,19 +2034,19 @@
         4,
         5,
         6,
+        7,
+        8,
         9,
         10,
-        11,
-        12,
         14,
         15,
         16,
         17,
         18,
-        7,
+        11,
         19,
         20,
-        8,
+        12,
         21,
         22,
         23,
@@ -2081,10 +2099,7 @@
         30,
         31,
         32,
-        33,
-        34,
-        35,
-        36
+        33
       ]
     }
   },
@@ -2095,13 +2110,13 @@
       "id": 0,
       "targets": [
         [
-          5,
+          6,
           "click"
         ]
       ],
       "inputs": [],
       "outputs": [
-        4
+        5
       ],
       "backend_fn": true,
       "js": null,
@@ -2137,138 +2152,6 @@
       "id": 1,
       "targets": [
         [
-          10,
-          "click"
-        ]
-      ],
-      "inputs": [
-        3
-      ],
-      "outputs": [
-        8
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "lambda_1",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": null,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "public",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 2,
-      "targets": [
-        [
-          11,
-          "click"
-        ]
-      ],
-      "inputs": [
-        3
-      ],
-      "outputs": [
-        8
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "lambda_2",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": null,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "public",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 3,
-      "targets": [
-        [
-          12,
-          "click"
-        ]
-      ],
-      "inputs": [
-        3
-      ],
-      "outputs": [
-        8
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "lambda_3",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": null,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "public",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 4,
-      "targets": [
-        [
           3,
           "change"
         ]
@@ -2277,14 +2160,12 @@
         3
       ],
       "outputs": [
-        10,
-        11,
-        12
+        10
       ],
       "backend_fn": true,
       "js": null,
       "queue": true,
-      "api_name": "lambda_4",
+      "api_name": "lambda_1",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -2312,18 +2193,18 @@
       "js_implementation": null
     },
     {
-      "id": 5,
+      "id": 2,
       "targets": [
         [
-          8,
+          12,
           "submit"
         ]
       ],
       "inputs": [
-        8
+        12
       ],
       "outputs": [
-        8,
+        12,
         16
       ],
       "backend_fn": true,
@@ -2357,7 +2238,7 @@
       "js_implementation": null
     },
     {
-      "id": 6,
+      "id": 3,
       "targets": [
         [
           null,
@@ -2366,15 +2247,149 @@
       ],
       "inputs": [
         16,
-        7
+        11
       ],
       "outputs": [
-        7
+        11
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
       "api_name": "_append_message_to_history",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 2,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 4,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [
+        16,
+        24,
+        3
+      ],
+      "outputs": [
+        17,
+        11
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": true,
+      "api_name": "_submit_fn",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 3,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 5,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [
+        11
+      ],
+      "outputs": [
+        24,
+        25
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": false,
+      "api_name": "lambda_2",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 4,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 6,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [],
+      "outputs": [
+        12
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": true,
+      "api_name": "lambda_3",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -2410,21 +2425,21 @@
         ]
       ],
       "inputs": [
-        16,
+        15,
         24,
-        3
+        14
       ],
       "outputs": [
-        17,
-        7
+        15,
+        14
       ],
       "backend_fn": true,
       "js": null,
-      "queue": true,
-      "api_name": "_submit_fn",
+      "queue": false,
+      "api_name": "_save_conversation",
       "api_description": null,
       "scroll_to_output": false,
-      "show_progress": "minimal",
+      "show_progress": "full",
       "show_progress_on": null,
       "batch": false,
       "max_batch_size": 4,
@@ -2452,146 +2467,12 @@
       "id": 8,
       "targets": [
         [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [
-        7
-      ],
-      "outputs": [
-        24,
-        25
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": false,
-      "api_name": "lambda_5",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 7,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 9,
-      "targets": [
-        [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [],
-      "outputs": [
-        8
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "lambda_6",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 8,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 10,
-      "targets": [
-        [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [
-        15,
-        24,
-        14
-      ],
-      "outputs": [
-        15,
-        14
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": false,
-      "api_name": "_save_conversation",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 9,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 11,
-      "targets": [
-        [
           22,
           "click"
         ]
       ],
       "inputs": [
-        8,
+        12,
         24,
         3
       ],
@@ -2630,10 +2511,10 @@
       "js_implementation": null
     },
     {
-      "id": 12,
+      "id": 9,
       "targets": [
         [
-          7,
+          11,
           "retry"
         ]
       ],
@@ -2675,7 +2556,7 @@
       "js_implementation": null
     },
     {
-      "id": 13,
+      "id": 10,
       "targets": [
         [
           null,
@@ -2687,12 +2568,146 @@
         24
       ],
       "outputs": [
-        7
+        11
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
       "api_name": "_append_message_to_history_1",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 9,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 11,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [],
+      "outputs": [
+        12
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": true,
+      "api_name": "lambda_4",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 10,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 12,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [
+        16,
+        24,
+        3
+      ],
+      "outputs": [
+        17,
+        11
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": true,
+      "api_name": "_submit_fn_1",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 11,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 13,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [
+        11
+      ],
+      "outputs": [
+        24,
+        25
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": false,
+      "api_name": "lambda_5",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -2729,12 +2744,12 @@
       ],
       "inputs": [],
       "outputs": [
-        8
+        12
       ],
       "backend_fn": true,
       "js": null,
       "queue": true,
-      "api_name": "lambda_7",
+      "api_name": "lambda_6",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -2770,21 +2785,21 @@
         ]
       ],
       "inputs": [
-        16,
+        15,
         24,
-        3
+        14
       ],
       "outputs": [
-        17,
-        7
+        15,
+        14
       ],
       "backend_fn": true,
       "js": null,
-      "queue": true,
-      "api_name": "_submit_fn_1",
+      "queue": false,
+      "api_name": "_save_conversation_1",
       "api_description": null,
       "scroll_to_output": false,
-      "show_progress": "minimal",
+      "show_progress": "full",
       "show_progress_on": null,
       "batch": false,
       "max_batch_size": 4,
@@ -2813,20 +2828,17 @@
       "targets": [
         [
           null,
-          "then"
+          "success"
         ]
       ],
-      "inputs": [
-        7
-      ],
+      "inputs": [],
       "outputs": [
-        24,
-        25
+        12
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_8",
+      "api_name": "lambda_7",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -2839,8 +2851,8 @@
         "cancel": false
       },
       "collects_event_data": false,
-      "trigger_after": 15,
-      "trigger_only_on_success": false,
+      "trigger_after": 2,
+      "trigger_only_on_success": true,
       "trigger_only_on_failure": false,
       "trigger_mode": "once",
       "api_visibility": "undocumented",
@@ -2857,149 +2869,18 @@
       "id": 17,
       "targets": [
         [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [],
-      "outputs": [
-        8
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "lambda_9",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 16,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 18,
-      "targets": [
-        [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [
-        15,
-        24,
-        14
-      ],
-      "outputs": [
-        15,
-        14
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": false,
-      "api_name": "_save_conversation_1",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 17,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 19,
-      "targets": [
-        [
-          null,
-          "success"
-        ]
-      ],
-      "inputs": [],
-      "outputs": [
-        8
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": false,
-      "api_name": "lambda_10",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 5,
-      "trigger_only_on_success": true,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 20,
-      "targets": [
-        [
-          7,
+          11,
           "retry"
         ]
       ],
       "inputs": [],
       "outputs": [
-        8
+        12
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_11",
+      "api_name": "lambda_8",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3027,7 +2908,7 @@
       "js_implementation": null
     },
     {
-      "id": 21,
+      "id": 18,
       "targets": [
         [
           null,
@@ -3036,12 +2917,12 @@
       ],
       "inputs": [],
       "outputs": [
-        8
+        12
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_12",
+      "api_name": "lambda_9",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3054,7 +2935,7 @@
         "cancel": false
       },
       "collects_event_data": false,
-      "trigger_after": 7,
+      "trigger_after": 4,
       "trigger_only_on_success": false,
       "trigger_only_on_failure": false,
       "trigger_mode": "once",
@@ -3069,7 +2950,7 @@
       "js_implementation": null
     },
     {
-      "id": 22,
+      "id": 19,
       "targets": [
         [
           null,
@@ -3078,12 +2959,12 @@
       ],
       "inputs": [],
       "outputs": [
-        8
+        12
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_13",
+      "api_name": "lambda_10",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3096,7 +2977,7 @@
         "cancel": false
       },
       "collects_event_data": false,
-      "trigger_after": 15,
+      "trigger_after": 12,
       "trigger_only_on_success": false,
       "trigger_only_on_failure": false,
       "trigger_mode": "once",
@@ -3111,10 +2992,10 @@
       "js_implementation": null
     },
     {
-      "id": 23,
+      "id": 20,
       "targets": [
         [
-          8,
+          12,
           "stop"
         ]
       ],
@@ -3151,10 +3032,10 @@
       "js_implementation": null
     },
     {
-      "id": 24,
+      "id": 21,
       "targets": [
         [
-          8,
+          12,
           "stop"
         ]
       ],
@@ -3171,8 +3052,8 @@
       "batch": false,
       "max_batch_size": 4,
       "cancels": [
-        7,
-        15
+        4,
+        12
       ],
       "types": {
         "generator": false,
@@ -3194,19 +3075,19 @@
       "js_implementation": null
     },
     {
-      "id": 25,
+      "id": 22,
       "targets": [
         [
-          7,
+          11,
           "undo"
         ]
       ],
       "inputs": [
-        7
+        11
       ],
       "outputs": [
-        7,
-        8
+        11,
+        12
       ],
       "backend_fn": true,
       "js": null,
@@ -3239,7 +3120,7 @@
       "js_implementation": null
     },
     {
-      "id": 26,
+      "id": 23,
       "targets": [
         [
           null,
@@ -3247,7 +3128,7 @@
         ]
       ],
       "inputs": [
-        7
+        11
       ],
       "outputs": [
         24,
@@ -3256,7 +3137,146 @@
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_14",
+      "api_name": "lambda_11",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 22,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 24,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [
+        15,
+        24,
+        14
+      ],
+      "outputs": [
+        15,
+        14
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": false,
+      "api_name": "_save_conversation_2",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": false,
+      "trigger_after": 23,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 25,
+      "targets": [
+        [
+          11,
+          "option_select"
+        ]
+      ],
+      "inputs": [
+        11
+      ],
+      "outputs": [
+        11,
+        16
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": true,
+      "api_name": "option_clicked",
+      "api_description": null,
+      "scroll_to_output": false,
+      "show_progress": "full",
+      "show_progress_on": null,
+      "batch": false,
+      "max_batch_size": 4,
+      "cancels": [],
+      "types": {
+        "generator": false,
+        "cancel": false
+      },
+      "collects_event_data": true,
+      "trigger_after": null,
+      "trigger_only_on_success": false,
+      "trigger_only_on_failure": false,
+      "trigger_mode": "once",
+      "api_visibility": "undocumented",
+      "rendered_in": null,
+      "render_id": null,
+      "connection": "sse",
+      "time_limit": null,
+      "stream_every": 0.5,
+      "event_specific_args": null,
+      "component_prop_inputs": [],
+      "js_implementation": null
+    },
+    {
+      "id": 26,
+      "targets": [
+        [
+          null,
+          "then"
+        ]
+      ],
+      "inputs": [
+        16,
+        24,
+        3
+      ],
+      "outputs": [
+        17,
+        11
+      ],
+      "backend_fn": true,
+      "js": null,
+      "queue": true,
+      "api_name": "_submit_fn_2",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3292,18 +3312,16 @@
         ]
       ],
       "inputs": [
-        15,
-        24,
-        14
+        11
       ],
       "outputs": [
-        15,
-        14
+        24,
+        25
       ],
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "_save_conversation_2",
+      "api_name": "lambda_12",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3332,143 +3350,6 @@
     },
     {
       "id": 28,
-      "targets": [
-        [
-          7,
-          "option_select"
-        ]
-      ],
-      "inputs": [
-        7
-      ],
-      "outputs": [
-        7,
-        16
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "option_clicked",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": true,
-      "trigger_after": null,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 29,
-      "targets": [
-        [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [
-        16,
-        24,
-        3
-      ],
-      "outputs": [
-        17,
-        7
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": true,
-      "api_name": "_submit_fn_2",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "minimal",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 28,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 30,
-      "targets": [
-        [
-          null,
-          "then"
-        ]
-      ],
-      "inputs": [
-        7
-      ],
-      "outputs": [
-        24,
-        25
-      ],
-      "backend_fn": true,
-      "js": null,
-      "queue": false,
-      "api_name": "lambda_15",
-      "api_description": null,
-      "scroll_to_output": false,
-      "show_progress": "full",
-      "show_progress_on": null,
-      "batch": false,
-      "max_batch_size": 4,
-      "cancels": [],
-      "types": {
-        "generator": false,
-        "cancel": false
-      },
-      "collects_event_data": false,
-      "trigger_after": 29,
-      "trigger_only_on_success": false,
-      "trigger_only_on_failure": false,
-      "trigger_mode": "once",
-      "api_visibility": "undocumented",
-      "rendered_in": null,
-      "render_id": null,
-      "connection": "sse",
-      "time_limit": null,
-      "stream_every": 0.5,
-      "event_specific_args": null,
-      "component_prop_inputs": [],
-      "js_implementation": null
-    },
-    {
-      "id": 31,
       "targets": [
         [
           null,
@@ -3500,7 +3381,7 @@
         "cancel": false
       },
       "collects_event_data": false,
-      "trigger_after": 30,
+      "trigger_after": 27,
       "trigger_only_on_success": false,
       "trigger_only_on_failure": false,
       "trigger_mode": "once",
@@ -3515,15 +3396,15 @@
       "js_implementation": null
     },
     {
-      "id": 32,
+      "id": 29,
       "targets": [
         [
-          7,
+          11,
           "clear"
         ]
       ],
       "inputs": [
-        7
+        11
       ],
       "outputs": [
         24,
@@ -3532,7 +3413,7 @@
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_16",
+      "api_name": "lambda_13",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3560,7 +3441,7 @@
       "js_implementation": null
     },
     {
-      "id": 33,
+      "id": 30,
       "targets": [
         [
           null,
@@ -3591,7 +3472,7 @@
         "cancel": false
       },
       "collects_event_data": false,
-      "trigger_after": 32,
+      "trigger_after": 29,
       "trigger_only_on_success": false,
       "trigger_only_on_failure": false,
       "trigger_mode": "once",
@@ -3606,7 +3487,7 @@
       "js_implementation": null
     },
     {
-      "id": 34,
+      "id": 31,
       "targets": [
         [
           25,
@@ -3617,12 +3498,12 @@
         25
       ],
       "outputs": [
-        7
+        11
       ],
       "backend_fn": true,
       "js": null,
       "queue": true,
-      "api_name": "lambda_17",
+      "api_name": "lambda_14",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3650,7 +3531,7 @@
       "js_implementation": null
     },
     {
-      "id": 35,
+      "id": 32,
       "targets": [
         [
           null,
@@ -3658,7 +3539,7 @@
         ]
       ],
       "inputs": [
-        7
+        11
       ],
       "outputs": [
         24,
@@ -3667,7 +3548,7 @@
       "backend_fn": true,
       "js": null,
       "queue": false,
-      "api_name": "lambda_18",
+      "api_name": "lambda_15",
       "api_description": null,
       "scroll_to_output": false,
       "show_progress": "full",
@@ -3680,7 +3561,7 @@
         "cancel": false
       },
       "collects_event_data": false,
-      "trigger_after": 34,
+      "trigger_after": 31,
       "trigger_only_on_success": false,
       "trigger_only_on_failure": false,
       "trigger_mode": "once",
@@ -3695,21 +3576,21 @@
       "js_implementation": null
     },
     {
-      "id": 36,
+      "id": 33,
       "targets": [
         [
-          28,
+          29,
           "click"
         ]
       ],
       "inputs": [
-        27,
+        28,
         3
       ],
       "outputs": [
-        30,
         31,
-        33
+        32,
+        34
       ],
       "backend_fn": true,
       "js": null,
@@ -3750,41 +3631,42 @@
         "children": []
       },
       {
-        "id": 2
-      },
-      {
-        "id": 36,
+        "id": 2,
         "children": [
           {
-            "id": 3
+            "id": 8,
+            "children": [
+              {
+                "id": 3
+              }
+            ]
           },
           {
-            "id": 4
+            "id": 4,
+            "children": [
+              {
+                "id": 7,
+                "children": [
+                  {
+                    "id": 5
+                  }
+                ]
+              },
+              {
+                "id": 6
+              }
+            ]
           }
         ]
-      },
-      {
-        "id": 5
       },
       {
         "id": 37,
         "children": [
           {
-            "id": 6,
+            "id": 9,
             "children": [
               {
-                "id": 9,
-                "children": [
-                  {
-                    "id": 10
-                  },
-                  {
-                    "id": 11
-                  },
-                  {
-                    "id": 12
-                  }
-                ]
+                "id": 10
               },
               {
                 "id": 14
@@ -3802,7 +3684,7 @@
                 "id": 18,
                 "children": [
                   {
-                    "id": 7
+                    "id": 11
                   },
                   {
                     "id": 19,
@@ -3814,7 +3696,7 @@
                             "id": 21,
                             "children": [
                               {
-                                "id": 8
+                                "id": 12
                               }
                             ]
                           }
@@ -3835,44 +3717,48 @@
                     "id": 25
                   }
                 ]
+              },
+              {
+                "id": 26,
+                "children": []
               }
             ]
           },
           {
-            "id": 26,
+            "id": 27,
             "children": [
               {
-                "id": 34,
+                "id": 35,
                 "children": [
                   {
-                    "id": 27
+                    "id": 28
                   }
                 ]
               },
               {
-                "id": 28
+                "id": 29
               },
               {
-                "id": 29,
+                "id": 30,
                 "children": [
                   {
-                    "id": 32,
+                    "id": 33,
                     "children": [
                       {
-                        "id": 30
+                        "id": 31
                       },
                       {
-                        "id": 31
+                        "id": 32
                       }
                     ]
                   }
                 ]
               },
               {
-                "id": 35,
+                "id": 36,
                 "children": [
                   {
-                    "id": 33
+                    "id": 34
                   }
                 ]
               }

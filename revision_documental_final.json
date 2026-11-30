@@ -1,0 +1,91 @@
+{
+  "metodo": "Revisión documental asistida contra las capturas y fragmentos registrados. No es validación administrativa independiente ni una estimación de exactitud poblacional.",
+  "resumen": "Se revisan las 14 consultas institucionales contra sus respaldos. Las orientaciones históricas no confirman requisitos actuales; la consulta de retículas se limita a navegación porque el corpus no confirma su contenido. Los errores de ejecución se separan de la suficiencia de la respuesta. SIN RAG presentó afirmaciones no respaldadas, por lo que se conserva sólo como control técnico.",
+  "temperatura": "En esta muestra de cuatro consultas, 0 y 0.2 produjeron orientación equivalente o pequeñas variaciones de redacción; no se observa una ventaja suficiente para aumentar la temperatura. Se conserva 0 por precaución, sin afirmar un óptimo estadístico ni determinismo absoluto.",
+  "casos": [
+    {
+      "pregunta": "¿Dónde consulto la convocatoria de admisión del ITT?",
+      "resultado": "Orientación histórica",
+      "observacion": "Enlace de aspirantes y aviso archivado «Convocatoria disponible proximamente». No se deducen fechas o costos vigentes.",
+      "sin_rag": "El modelo propuso una URL sin evidencia institucional recibida; no debe utilizarse como orientación oficial."
+    },
+    {
+      "pregunta": "¿Qué carreras ofrece el ITT?",
+      "resultado": "Catálogo extraído",
+      "observacion": "Extracción determinista verificada: 10 programas escolarizados, tres no escolarizados, dos maestrías y un doctorado. No se atribuye esta salida al LLM.",
+      "sin_rag": "La lista incluye programas no presentes en el catálogo archivado; no es una oferta educativa verificada."
+    },
+    {
+      "pregunta": "¿Qué requisitos oficiales se publican para aspirantes del ITT?",
+      "resultado": "Orientación limitada",
+      "observacion": "Se remite a la fuente de admisión sin inventar requisitos que la captura no publica. Es una limitación del corpus, no una lista completa de requisitos.",
+      "sin_rag": "La abstención no sustituye la consulta de la convocatoria vigente."
+    },
+    {
+      "pregunta": "¿Dónde consulto la reinscripción del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "El aviso 325 corresponde al proceso de agosto-diciembre 2026; se mantiene el carácter histórico, sin extrapolar a otro periodo.",
+      "sin_rag": "Respuesta genérica y referencias administrativas no verificadas; no recibe documentos."
+    },
+    {
+      "pregunta": "¿Cómo inicio el servicio social en el ITT?",
+      "resultado": "Orientación de trámite",
+      "observacion": "La fuente de Vinculación menciona 65% de créditos, guía de MI TEC y Oficina de Servicio Social. No se demuestra cumplimiento de requisitos por el usuario ni ejecución del trámite.",
+      "sin_rag": "Los pasos y oficinas generados sin documentación no acreditan el procedimiento real."
+    },
+    {
+      "pregunta": "¿Dónde encuentro las retículas del ITT?",
+      "resultado": "Navegación limitada",
+      "observacion": "Se enlaza oferta educativa para ubicar la carrera, pero se aclara expresamente que la captura no confirma contenido o disponibilidad de retículas. No se considera resuelto el detalle curricular.",
+      "sin_rag": "Orientación genérica sin documento curricular que respalde disponibilidad o contenido."
+    },
+    {
+      "pregunta": "¿Dónde consulto los trámites de titulación del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "La página de egresados incluye recepción profesional y título/cédula. La respuesta enlaza esa página, no inventa requisitos.",
+      "sin_rag": "Las sugerencias de contacto y requisitos potenciales no se validan con fuentes recibidas."
+    },
+    {
+      "pregunta": "¿Dónde está la bolsa de trabajo del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "La URL citada coincide con la página oficial de bolsa de trabajo del ITT. No se prometen vacantes actuales.",
+      "sin_rag": "Se observó generación de ubicación no respaldada; no usar como dirección institucional."
+    },
+    {
+      "pregunta": "¿Qué información hay sobre seguimiento de egresados del ITT?",
+      "resultado": "Resumen documental",
+      "observacion": "El procedimiento ITT-L-VI-19-PR-01 describe directorio, encuestas, análisis e informe para evaluar pertinencia e inserción laboral; contrastado con objetivo y alcance del PDF.",
+      "sin_rag": "Las características atribuidas a un sistema de seguimiento no están demostradas por documentos recibidos."
+    },
+    {
+      "pregunta": "¿Dónde consulto el calendario escolar del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "El aviso 327 publica el calendario de agosto-diciembre 2026. No se infieren fechas de otro semestre.",
+      "sin_rag": "Indica una consulta genérica sin la ruta ni el periodo respaldados."
+    },
+    {
+      "pregunta": "¿Dónde está la normatividad del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "La cita corresponde a /personal/docsNormativos. El índice de documentos no prueba por sí mismo vigencia de cada norma.",
+      "sin_rag": "No verifica las áreas o documentos que sugiere consultar."
+    },
+    {
+      "pregunta": "¿Qué servicios académicos digitales ofrece el ITT?",
+      "resultado": "Lista orientativa",
+      "observacion": "Correo institucional, Gestión del Curso y Biblioteca Electrónica figuran en /personal. La respuesta es orientativa y parcial: el adjetivo «completo» no acredita exhaustividad ni calidad del servicio. No se certifica disponibilidad o acceso por usuario. Se corrigieron las equivalencias de siglas erróneas del intento previo.",
+      "sin_rag": "La generación sin fuentes no permite comprobar los servicios; si alcanza el límite de tokens se informa sin publicar el texto cortado."
+    },
+    {
+      "pregunta": "¿Dónde consulto residencias profesionales del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "La página de Vinculación contiene la sección de Residencias Profesionales. Se separa de Servicio Social para no confundir oficinas o extensiones.",
+      "sin_rag": "Orientación genérica, sin evidencia de procedimientos ni contactos."
+    },
+    {
+      "pregunta": "¿Dónde están los lineamientos de créditos complementarios del ITT?",
+      "resultado": "Navegación respaldada",
+      "observacion": "La página de documentos normativos enlaza el lineamiento de Acreditación de Actividades Complementarias. Su aplicabilidad al plan debe confirmarse; no se convierten documentos históricos en requisitos universales actuales.",
+      "sin_rag": "No acredita el documento o su vigencia para el plan consultado."
+    }
+  ]
+}

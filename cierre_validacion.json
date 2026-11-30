@@ -1,0 +1,48 @@
+{
+  "fecha_utc": "2026-11-30T17:36:34.410472+00:00",
+  "funcional_texto": "34 salidas evaluadas: 14 consultas institucionales en ambas rutas y seis controles adicionales/de dominio; 0 errores de ejecución. Los estados deterministas no cuentan como inferencia.",
+  "revision_texto": "Se revisan las 14 consultas institucionales contra sus respaldos. Las orientaciones históricas no confirman requisitos actuales; la consulta de retículas se limita a navegación porque el corpus no confirma su contenido. Los errores de ejecución se separan de la suficiencia de la respuesta. SIN RAG presentó afirmaciones no respaldadas, por lo que se conserva sólo como control técnico.",
+  "temperatura_tabla": [
+    [
+      "Temperatura",
+      "Observación en cuatro consultas"
+    ],
+    [
+      "0",
+      "4 ejecutadas; 0 errores; 0 abstenciones."
+    ],
+    [
+      "0.2",
+      "4 ejecutadas; 0 errores; 0 abstenciones."
+    ]
+  ],
+  "temperatura_texto": "En esta muestra de cuatro consultas, 0 y 0.2 produjeron orientación equivalente o pequeñas variaciones de redacción; no se observa una ventaja suficiente para aumentar la temperatura. Se conserva 0 por precaución, sin afirmar un óptimo estadístico ni determinismo absoluto.",
+  "estres_tabla": [
+    [
+      "Medida",
+      "Resultado observado"
+    ],
+    [
+      "Solicitudes / concurrencia",
+      "12 / 1 (serie)"
+    ],
+    [
+      "Errores de ejecución",
+      "0"
+    ],
+    [
+      "Mínimo / mediana / máximo",
+      "1.848 / 2.706 / 4.377 s"
+    ],
+    [
+      "p95 (rango más próximo)",
+      "4.377 s"
+    ]
+  ],
+  "diapositiva_resultados": [
+    "14 pruebas unitarias aprobadas",
+    "14 escenarios · 0 fallos de ejecución",
+    "T=0 / 0.2 · estrés p95 4.38 s"
+  ],
+  "notas_resultados": "Se revisan las 14 consultas institucionales contra sus respaldos. Las orientaciones históricas no confirman requisitos actuales; la consulta de retículas se limita a navegación porque el corpus no confirma su contenido. Los errores de ejecución se separan de la suficiencia de la respuesta. SIN RAG presentó afirmaciones no respaldadas, por lo que se conserva sólo como control técnico. En esta muestra de cuatro consultas, 0 y 0.2 produjeron orientación equivalente o pequeñas variaciones de redacción; no se observa una ventaja suficiente para aumentar la temperatura. Se conserva 0 por precaución, sin afirmar un óptimo estadístico ni determinismo absoluto. Estrés en serie: 0 errores; no se prueba concurrencia."
+}
