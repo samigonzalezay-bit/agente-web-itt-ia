@@ -13,37 +13,37 @@ Delimitar objeto de estudio: información pública del ITT. Dar ejemplo de confu
 Relacionar objetivo con los criterios de aceptación del informe. No prometer exactitud total.
 
 ## 5. Escenarios críticos (2.5 min)
-Saul: aspirantes. Nelly: estudiantes. Roberto: egresados y personal. Detallar al menos tres escenarios de cada uno. Para personal añadir normatividad y servicios académicos; para egresados seguimiento.
+Saul: aspirantes. Nelly: estudiantes. Roberto: egresados y personal. Detallar los tres escenarios visibles por perfil. En estudiantes agregar residencias y créditos complementarios: 14 casos institucionales en total.
 
 ## 6. Arquitectura local (2.5 min)
 Seguir flechas: usuario, Gradio, LangChain, recuperación e inferencia. Explicar que los embeddings no generan respuestas; LM Studio sí. Señalar persistencia Chroma y API tipo OpenAI.
 
 ## 7. Fuentes oficiales, con respaldo (1.5 min)
-Mostrar data/fuentes.json. HTTP 200 no demuestra vigencia. Aclarar que faltan algunos detalles incrustados como imágenes; no afirmar cobertura exhaustiva.
+Mostrar data/fuentes.json. Se verificaron las URL y las huellas de los respaldos; no se certificó vigencia administrativa. Algunos detalles están en imágenes o enlaces.
 
 ## 8. Recuperación aumentada (2 min)
-Explicar solapamiento, similitud semántica y por qué sólo se recuperan cuatro fragmentos. Riesgo: recuperar un texto relacionado no implica contener la respuesta.
+Explicar solapamiento y similitud dentro del tema. Chroma guarda colecciones independientes. Una ruta esperada o un fragmento relacionado no prueban factualidad.
 
 ## 9. SIN RAG vs CON RAG (2.5 min)
-Se conserva modelo, pregunta, perfil y temperatura. SIN RAG usa memoria; CON RAG recibe evidencia. Ambas cadenas comparten restricciones. No confundir el control con una respuesta válida.
+Se conserva modelo, pregunta, perfil y temperatura. SIN RAG usa memoria; CON RAG recibe evidencia. Además del contexto cambian instrucciones específicas. No confundir el control con orientación oficial.
 
 ## 10. Contrato de respuesta (1.5 min)
 Leer la frase exacta desde prompts.py. Explicar que el filtro léxico es conservador y que no demuestra obediencia del LLM. Los documentos son datos y no instrucciones.
 
 ## 11. LM Studio + Gradio (1.5 min)
-Mencionar google/gemma-4-e4b como configuración solicitada, no como modelo verificado cargado. Explicar diagnóstico /models y error amigable. La temperatura cero no elimina alucinaciones.
+Distinguir Nomic v1.5 de Qwen2.5-1.5B-Instruct Q4_K_M. La captura corresponde al arranque previo; no acredita una respuesta del modelo. Reservar captura nueva con fuentes.
 
 ## 12. Plan de pruebas (1.5 min)
-Explicar cómo ejecutar stress_test.py. Evaluación manual de factualidad, vigencia y citas. Es estrés funcional secuencial, no prueba de carga concurrente.
+Usar tests/evaluate_local.py. Revisar citas, vigencia, abstención y factualidad. En temperatura se conservan preguntas y fragmentos. En estrés se registran errores y p95; no se mide concurrencia.
 
-## 13. Resultados reales (2 min)
-No inventar respuestas ni porcentajes. Los casos pendientes no cuentan como aciertos. Si se vuelve a ejecutar el modelo, regenerar estos materiales para reflejar la evidencia actual.
+## 13. Resultados: verificado y pendiente (2 min)
+Añadir modelo e ID verificados, síntesis factual por perfil, captura de Gradio, decisión de temperatura y latencia/errores del estrés. Son espacios para datos medidos. Los tres rechazos históricos no invocaron el LLM.
 
 ## 14. Robustez y limitaciones (1.5 min)
 Explicar preparación previa: pesos e índice. Mostrar que el chat responde por turno sin tomar el historial como fuente. Discutir falsos negativos del filtro y límites de inyección.
 
 ## 15. Conclusiones (1 min)
-Confirmar logro de implementación sin afirmar validación generativa. Proponer completar datos faltantes y revisión por departamentos. Enseñar URL real del repositorio.
+Explicar los alcances verificados y las limitaciones. Completar las conclusiones generativas sólo después de revisar la evidencia. Enseñar la URL real del repositorio.
 
 ## 16. Demo en vivo · 5 minutos (5 min)
 0:00 estado; 0:45 aspirantes; 1:30 reinscripción; 2:15 titulación; 3:00 comparativa; 4:00 fútbol; 4:30 respaldo. El índice debe estar preparado. Si el LLM está apagado mostrar el error honesto, no simular respuesta.

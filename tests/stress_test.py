@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from config import PROFILES, QUICK_QUESTIONS, REFUSAL
-from rag_engine import get_engine, health, in_domain
+from rag_engine import get_engine, health, in_domain, is_catalog_question
 
 CASES = [(p, q) for p in PROFILES for q in QUICK_QUESTIONS[p]] + [
     ('Estudiantes regulares', '¿Dónde consulto residencias profesionales del ITT?'),
@@ -33,7 +33,9 @@ def main():
             elif available:
                 engine = engine or get_engine()
                 a, b, fragments = engine.compare(question, profile)
-                row.update(sin_rag=a, con_rag=b, fragmentos=fragments, estado='EJECUTADA_LLM')
+                status = ('ORIENTACION_HISTORICA_CON_RAG' if '(historical_admission)' in fragments else
+                          'CATALOGO_CON_RAG' if is_catalog_question(question) else 'EJECUTADA_LLM')
+                row.update(sin_rag=a, con_rag=b, fragmentos=fragments, estado=status)
             else:
                 row['fragmentos'] = diagnostic
         except Exception as exc:

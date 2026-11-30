@@ -1,5 +1,6 @@
 """Verifica realmente pruebas unitarias, UI y endpoints sin requerir inferencia."""
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -33,14 +34,17 @@ def main():
         r.raise_for_status()
         configuration=r.json()
         labels=[component.get('props',{}).get('label') for component in configuration['components']]
-        assert 'Asistente Institucional (Chat)' in labels
-        assert 'Comparativa Técnica (SIN RAG vs CON RAG)' in labels
+        assert 'Asistente virtual' in labels
+        assert 'Evaluación técnica (RAG)' in labels
         (ROOT/'assets/gradio_config_verificada.json').write_text(json.dumps(configuration,ensure_ascii=False,indent=2),encoding='utf-8')
-        checks={'fecha_utc': datetime.now(timezone.utc).isoformat(),
-                'unitarias': '6/6 pruebas unitarias aprobadas; incluye cargador sin red y servidor desconectado.',
-                'interfaz': 'Arranque real Gradio en 127.0.0.1:7861; /config HTTP 200; dos pestañas verificadas; rechazo y diagnóstico sin LM Studio comprobados.',
-                'indice': 'Pendiente de preparar embeddings y Chroma.'}
-        (ROOT/'validacion_tecnica.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2),encoding='utf-8')
+        path = ROOT/'validacion_tecnica.json'
+        checks = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+        count = re.search(r'Ran (\d+) tests?', result.stderr)
+        checks.update(fecha_utc=datetime.now(timezone.utc).isoformat(),
+                      unitarias=f'{count[1]}/{count[1]} pruebas unitarias aprobadas.' if count else 'Pruebas unitarias aprobadas; consultar registro.',
+                      interfaz='Arranque real Gradio en 127.0.0.1:7861; /config HTTP 200; dos pestañas verificadas; rechazo y manejo de desconexión comprobados.')
+        checks.setdefault('indice', 'Pendiente de preparar embeddings y Chroma.')
+        path.write_text(json.dumps(checks,ensure_ascii=False,indent=2),encoding='utf-8')
         print(json.dumps(checks,ensure_ascii=False,indent=2))
     finally:
         demo.close()
